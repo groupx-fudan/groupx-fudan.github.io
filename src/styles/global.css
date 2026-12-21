@@ -920,7 +920,48 @@ strong {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
+  margin-top: 1rem;
   font-size: 0.82rem;
+}
+
+.tool-overview h2 {
+  margin: 0.2rem 0 0.4rem;
+  font-size: 1.5rem;
+}
+
+.tool-paragraph {
+  max-width: 70ch;
+  margin-top: 0.7rem;
+  color: var(--ink-2);
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+.tool-list {
+  display: grid;
+  gap: 0.4rem;
+  max-width: 70ch;
+  margin-top: 0.9rem;
+  padding-left: 1.1rem;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  list-style: disc;
+}
+
+.info-item h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.info-item h3 a:hover {
+  color: var(--accent);
+}
+
+.reference-text {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink-2);
 }
 
 .archive-details {

@@ -24,6 +24,7 @@ export const NAV = [
   { key: 'people', href: '/people/' },
   { key: 'publications', href: '/publications/' },
   { key: 'patents', href: '/patents/' },
+  { key: 'tools', href: '/tools/' },
   { key: 'talks', href: '/talks/' },
   { key: 'teaching', href: '/teaching/' },
   { key: 'news', href: '/news/' },

@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ui, type Lang } from '../i18n/ui';
+import { femm } from '../data/femm';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${t.tools.title} — ${lang === 'zh' ? 'Group X · 复旦大学' : 'Group X · Fudan University'}`}
+  description={t.tools.lede}
+>
+  <header class="page-header">
+    <div class="container container--narrow">
+      <h1>{t.tools.title}</h1>
+      <p class="lede">{t.tools.lede}</p>
+      <p class="page-meta">{femm.title} · {t.tools.version} {femm.version}</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container container--narrow">
+      <section class="tool-overview">
+        <p class="eyebrow">{t.tools.softwareKicker}</p>
+        <h2>{femm.title}</h2>
+        <p class="section-intro">{femm.description[lang]}</p>
+        {femm.paragraphs[lang].map((paragraph) => <p class="tool-paragraph">{paragraph}</p>)}
+        <p class="tool-links">
+          {femm.links.map((link) => <a href={link.url} target="_blank" rel="noopener">{link.label} ↗</a>)}
+        </p>
+      </section>
+
+      <section class="info-section">
+        <h2>{t.tools.featuresHeading}</h2>
+        <p class="small">{t.tools.featuresNote.replace('{version}', femm.version)}</p>
+        <ul class="tool-list">
+          {femm.features[lang].map((feature) => <li>{feature}</li>)}
+        </ul>
+      </section>
+
+      <section class="info-section">
+        <h2>{t.tools.requirementsHeading}</h2>
+        {femm.requirements[lang].map((requirement) => <p class="tool-paragraph">{requirement}</p>)}
+      </section>
+
+      <section class="info-section">
+        <h2>{t.tools.resourcesHeading}</h2>
+        <div class="info-list">
+          {femm.resources.map((resource) => (
+            <article class="info-item">
+              <h3><a href={resource.url} target="_blank" rel="noopener">{resource.label[lang]} ↗</a></h3>
+              <p class="small">{resource.description[lang]}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="info-section">
+        <h2>{t.tools.referencesHeading}</h2>
+        <p class="small">{t.tools.citationNote}</p>
+        <div class="info-list">
+          {femm.references.map((reference) => (
+            <article class="info-item">
+              <p class="reference-text">{reference.text}</p>
+              <p class="small">
+                <a href={reference.url} target="_blank" rel="noopener">{reference.linkLabel} ↗</a>
+              </p>
+            </article>
+          ))}
+        </div>
+      </section>
+    </div>
+  </section>
+</BaseLayout>

@@ -180,7 +180,7 @@ export const ui = {
     pubs: {
       kicker: 'Publications',
       title: 'Publications & patents',
-      lede: 'Eighty-four papers, preprints, and book chapters, plus eight granted patents from the group. Prof. Xiao’s name is highlighted.',
+      lede: 'Eighty-five papers, preprints, and book chapters, plus eight granted patents from the group. Prof. Xiao’s name is highlighted.',
       searchPlaceholder: 'Search by title, author, journal, or year…',
       byYear: 'By year',
       byField: 'By field',
@@ -436,7 +436,7 @@ export const ui = {
     pubs: {
       kicker: '论文',
       title: '论文与专利',
-      lede: '课题组发表的 84 篇论文、预印本与书籍章节，以及 8 项已授权专利。肖江教授的名字以粗体标出。',
+      lede: '课题组发表的 85 篇论文、预印本与书籍章节，以及 8 项已授权专利。肖江教授的名字以粗体标出。',
       searchPlaceholder: '按标题、作者、期刊或年份搜索…',
       byYear: '按年份',
       byField: '按领域',

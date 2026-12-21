@@ -88,4 +88,4 @@ rsync -az --delete dist/ ali:~/www/groupx/
 
 ## Credits
 
-Content and images from the original Group X website. Design and build: Astro, 2026.
+Content and images from the original Group X website. Built with opencode + deepseek using Astro, 2026.

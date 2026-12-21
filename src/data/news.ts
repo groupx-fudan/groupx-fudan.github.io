@@ -5,7 +5,9 @@ export type NewsTag =
   | 'transport'
   | 'cavitronics'
   | 'neuromorphic'
+  | 'unconventional'
   | 'probabilistic'
+  | 'dynamics'
   | 'afm'
   | 'simulation'
   | 'milestones'
@@ -16,7 +18,9 @@ export const newsTags: Record<NewsTag, { en: string; zh: string }> = {
   transport: { en: 'Spin transport', zh: '自旋输运' },
   cavitronics: { en: 'Spin cavitronics', zh: '自旋腔电子学' },
   neuromorphic: { en: 'Neuromorphic computing', zh: '神经形态计算' },
+  unconventional: { en: 'Unconventional computing', zh: '非常规计算' },
   probabilistic: { en: 'Probabilistic computing', zh: '概率计算' },
+  dynamics: { en: 'Spin dynamics', zh: '自旋动力学' },
   afm: { en: 'Antiferromagnetic spintronics', zh: '反铁磁自旋电子学' },
   simulation: { en: 'Micromagnetic simulation', zh: '微磁学模拟' },
   milestones: { en: 'Milestones', zh: '组内动态' },
@@ -666,6 +670,456 @@ The work was led by Yutian Wang and published in *Physical Review B*.
 这项工作主要由王昱天完成，发表于 *Physical Review B*。
 
 **参考文献：** Wang, Y. & Xiao, J. Mechanism for broadened linewidth in antiferromagnetic resonance. *Phys. Rev. B* **110**, 134409 (2024). ${link('DOI', 'https://doi.org/10.1103/PhysRevB.110.134409')}`,
+    },
+  },
+  {
+    slug: 'pbit-sensing',
+    date: '2025-03-25',
+    tag: 'probabilistic',
+    image: '/images/news/pbit-sensing.png',
+    title: {
+      en: 'Turning Noise into a Powerful Sensing Tool',
+      zh: '让噪声成为灵敏的传感工具',
+    },
+    summary: {
+      en: 'A probabilistic bit can turn its own randomness into a sensor: an external signal shifts the odds of 0 and 1, and the statistics of the bitstream reveal the signal.',
+      zh: '概率比特可以把自身的随机性变成传感器：外部信号改变 0 与 1 的出现概率，而比特流的统计规律揭示了信号。',
+    },
+    original: 'en',
+    body: {
+      en: `Noise is usually treated as an enemy of precision measurement. What if randomness itself could become the sensing mechanism?
+
+In a study published in *Applied Physics Letters*, we explored how probabilistic bits—p-bits—can be used for measurement and sensing. Unlike a conventional bit, which settles at 0 or 1, a p-bit fluctuates continuously between the two states. An external signal changes the probability of finding it in either state.
+
+That sensitivity is the sensing principle. By recording a stream of random outputs and analysing their statistics, we can infer the strength of the signal acting on the p-bit. Instead of suppressing fluctuations, the measurement makes use of them.
+
+![Probabilistic bits for measurement and sensing](/images/news/pbit-sensing.png)
+
+*Figure 1. Probabilistic-bit measurements. Top: reference distributions at zero field, initial temperature, and the start of timekeeping. Bottom: shifted distributions caused by a magnetic field, a temperature change, or the passage of time.*
+
+The work extends p-bits beyond their familiar role as building blocks for unconventional computing and points toward sensors that exploit the intrinsic randomness of physical systems.
+
+**Publication:** Y. Liu and J. Xiao, “Application of probabilistic bits in measurement and sensing,” *Applied Physics Letters* **126**, 122403 (2025). [DOI](https://doi.org/10.1063/5.0253449)`,
+      zh: `噪声通常被视为精密测量的敌人。但如果随机性本身就可以成为传感机制呢？
+
+在一项发表于 *Applied Physics Letters* 的研究中，我们探讨了如何利用概率比特（p-bit）进行测量与传感。与最终稳定在 0 或 1 的传统比特不同，p-bit 会在两个状态之间持续随机涨落。外部信号会改变它处于任一状态的概率。
+
+这种敏感性正是传感的原理。通过记录一连串随机输出并分析其统计规律，就可以反推出作用在 p-bit 上的信号强度。测量不再压制涨落，而是把涨落当作资源。
+
+![用于测量与传感的概率比特](/images/news/pbit-sensing.png)
+
+*图 1. 概率比特测量示意。上：零磁场、初始温度和计时开始时的参考分布；下：磁场、温度变化或时间流逝导致的分布偏移。*
+
+这项工作把 p-bit 从非常规计算的基本单元拓展到传感领域，为利用物理系统内禀随机性的新型传感技术提供了思路。
+
+**参考文献：** Y. Liu and J. Xiao, “Application of probabilistic bits in measurement and sensing,” *Applied Physics Letters* **126**, 122403 (2025). [DOI](https://doi.org/10.1063/5.0253449)`,
+    },
+  },
+  {
+    slug: 'wave-computing',
+    date: '2025-09-30',
+    tag: 'unconventional',
+    image: '/images/news/wave-computing.png',
+    title: {
+      en: 'Letting Waves Solve Optimization Problems',
+      zh: '让波动来求解优化问题',
+    },
+    summary: {
+      en: 'Optimization problems can be encoded into a network of coupled wave elements, letting collective dynamics search for a solution in parallel.',
+      zh: '优化问题可以被编码进耦合波动单元组成的网络，让集体动力学并行地寻找解。',
+    },
+    original: 'en',
+    body: {
+      en: `Finding the shortest delivery route, scheduling thousands of tasks, or designing an efficient network may seem like very different challenges. Yet they all belong to a broad class of mathematical problems known as optimization problems. As these problems grow in size, finding good solutions can become increasingly demanding for conventional computers.
+
+In a study published in *Physical Review Applied*, we explored a different approach to computation—using the collective dynamics of waves.
+
+Waves naturally interact, interfere, and organize themselves into complex patterns. By constructing a network of interacting dynamical elements, an optimization problem can be encoded into the physical properties of the network. As the system evolves, its collective behavior can be used to identify candidate solutions.
+
+![Wave computing based on dynamical networks](/images/news/wave-computing.png)
+
+*Figure 1. A wave-based dynamical network. (a) Graph representation with functional devices on nodes and edges; the orange subgraph forms a one-dimensional chain for the number-partitioning problem. (b) Signal operations in the frequency and time domains. (c) Crossbar construction of the network.*
+
+Unlike conventional computers that execute a sequence of programmed instructions, wave-based computers can exploit the inherently parallel nature of physical systems.
+
+This research contributes to the growing field of unconventional computing and offers new perspectives on how naturally occurring physical processes could be harnessed to tackle computationally challenging problems.
+
+**Publication:** Y. Liu and J. Xiao, “Wave computing based on dynamical networks: Applications in optimization problems,” *Physical Review Applied* **24**, 034082 (2025). [DOI](https://doi.org/10.1103/xztx-sf2h)`,
+      zh: `寻找最短配送路线、为数千项任务安排日程，或设计一个高效网络，看起来似乎是截然不同的问题。但它们都属于同一类数学问题——优化问题。随着问题规模增大，传统计算机寻找好解变得越来越困难。
+
+在一项发表于 *Physical Review Applied* 的研究中，我们探索了一条不同的计算路径：利用波动的集体动力学。
+
+波会自然地相互作用、干涉，并组织成复杂图案。通过构造由相互作用的动力学单元组成的网络，可以把优化问题编码进网络的物理性质中。随着系统演化，其集体行为可以用来寻找候选解。
+
+![基于动力学网络的波动计算](/images/news/wave-computing.png)
+
+*图 1. 基于波动的动力学网络。(a) 节点与边带有功能器件的图表示，橙色子图构成用于数划分问题的一维链；(b) 频域与时域中的信号操作；(c) 网络的交叉阵列构造。*
+
+与按程序逐条执行指令的传统计算机不同，基于波动的计算可以发挥物理系统内在的并行性。
+
+这项研究属于不断发展的非常规计算领域，也为利用自然发生的物理过程解决计算难题提供了新的视角。
+
+**参考文献：** Y. Liu and J. Xiao, “Wave computing based on dynamical networks: Applications in optimization problems,” *Physical Review Applied* **24**, 034082 (2025). [DOI](https://doi.org/10.1103/xztx-sf2h)`,
+    },
+  },
+  {
+    slug: 'resonance-probing',
+    date: '2025-02-11',
+    tag: 'cavitronics',
+    image: '/images/news/resonance-probing.png',
+    title: {
+      en: 'What Do We Really See in a Resonance Spectrum?',
+      zh: '共振谱中我们究竟看到了什么？',
+    },
+    summary: {
+      en: 'The same coupled resonators can show peaks, dips, or split features depending on where the probes are attached—so spectra must be read together with the measurement geometry.',
+      zh: '同一对耦合谐振腔会因探针连接方式不同而呈现峰、谷或劈裂——因此解读谱线时必须同时考虑测量几何。',
+    },
+    original: 'en',
+    body: {
+      en: `Imagine listening to a musical instrument from different positions in a room. Although the instrument remains the same, the sound you hear may change considerably depending on where you listen.
+
+A similar phenomenon occurs when scientists investigate coupled resonant systems.
+
+In a study published in *Optics Express*, we examined how the configuration of measurement probes influences the interpretation of scattering-parameter (S-parameter) spectra.
+
+S-parameters describe how electromagnetic signals are reflected and transmitted through a system. They are widely used to investigate resonances and interactions in optical, microwave, and magnetic systems. Features such as peaks, dips, and spectral splitting are often used to identify the underlying physical modes.
+
+However, the measured spectrum depends not only on the resonant system itself but also on how signals are introduced and detected.
+
+![Different probing configurations of coupled resonators](/images/news/resonance-probing.png)
+
+*Figure 1. Probing two coupled modes with S-parameters. The modes couple directly (g) and indirectly through the probing channel (g′). The measured spectrum therefore contains contributions from both the system and the probing geometry.*
+
+The study highlights the importance of distinguishing the intrinsic properties of a system from the signatures introduced by the measurement process.
+
+These insights provide useful guidance for interpreting experimental spectra and designing measurements in a wide range of coupled physical systems, from photonic devices to cavity magnonics.
+
+**Publication:** J. Wang and J. Xiao, “Interpreting S-parameter spectra in coupled resonant systems: the role of probing configurations,” *Optics Express* **33**, 7146–7154 (2025). [DOI](https://doi.org/10.1364/OE.551120)`,
+      zh: `想象在房间的不同位置聆听同一件乐器。乐器没有变化，但你听到的声音可能因位置不同而明显改变。
+
+研究耦合共振系统时，也会出现类似的现象。
+
+在一项发表于 *Optics Express* 的研究中，我们考察了测量探针的配置如何影响对散射参数（S 参数）谱的解读。
+
+S 参数描述电磁信号如何被系统反射和透射，广泛应用于光学、微波和磁性系统中的共振与相互作用研究。人们常通过峰、谷和谱线劈裂等特征来识别系统内部的物理模式。
+
+然而，测得的谱不仅取决于共振系统本身，也取决于信号如何被引入和检测。
+
+![耦合谐振腔的不同探测配置](/images/news/resonance-probing.png)
+
+*图 1. 用 S 参数探测两个耦合模式。两个模式既直接耦合（g），也通过探测通道间接耦合（g′），因此测得的谱同时包含系统与探测几何的贡献。*
+
+这项研究强调了区分系统固有性质与测量过程所引入特征的重要性。
+
+这些认识有助于更准确地解读实验谱线，并指导从光子器件到腔磁振子学等广泛耦合系统中的测量设计。
+
+**参考文献：** J. Wang and J. Xiao, “Interpreting S-parameter spectra in coupled resonant systems: the role of probing configurations,” *Optics Express* **33**, 7146–7154 (2025). [DOI](https://doi.org/10.1364/OE.551120)`,
+    },
+  },
+  {
+    slug: 'afm-spin-waves',
+    date: '2025-10-01',
+    tag: 'afm',
+    image: '/images/news/afm-spin-waves.png',
+    title: {
+      en: 'Exploring Spin Waves in Antiferromagnetic Thin Films',
+      zh: '探索反铁磁薄膜中的自旋波',
+    },
+    summary: {
+      en: 'Micromagnetic simulations show how exchange and dipolar interactions shape spin-wave propagation in antiferromagnetic thin films.',
+      zh: '微磁学模拟揭示了交换作用与偶极相互作用如何共同塑造反铁磁薄膜中的自旋波传播。',
+    },
+    original: 'en',
+    body: {
+      en: `In an ordinary magnet, neighboring magnetic moments tend to point in the same direction. In an antiferromagnet, however, they point in opposite directions, largely canceling each other out. Despite their seemingly quiet magnetic appearance, antiferromagnets possess remarkably rich and fast internal dynamics.
+
+In a study published in *Chinese Physics B*, we investigated how spin waves propagate in antiferromagnetic thin films using micromagnetic simulations.
+
+Spin waves are collective oscillations of magnetic moments that can transport energy and information without requiring the movement of electric charges. Their behavior is governed by several competing magnetic interactions, including the short-range exchange interaction and the long-range magnetic dipolar interaction.
+
+![Spin waves in an antiferromagnetic thin film](/images/news/afm-spin-waves.png)
+
+*Figure 4. Spin-wave dispersion and mode profiles in antiferromagnetic thin films for perpendicular (a) and in-plane (b, c) magnetization. The red and blue profiles show the net magnetization projected onto two transverse directions.*
+
+The study explores how these interactions jointly shape the properties of spin waves in thin-film geometries. Numerical simulations provide a way to visualize the underlying magnetic dynamics and investigate the relationship between spin-wave frequency and wavelength.
+
+Understanding these fundamental properties is an important step toward developing antiferromagnetic magnonics, an emerging field that seeks to exploit the exceptionally fast dynamics of antiferromagnets for future information technologies.
+
+**Publication:** J. Wang and J. Xiao, “Micromagnetic study of the dipolar-exchange spin waves in antiferromagnetic thin films,” *Chinese Physics B* **34**, 107505 (2025). [DOI](https://doi.org/10.1088/1674-1056/addaa4)`,
+      zh: `在普通磁体中，相邻磁矩倾向于指向同一方向；而在反铁磁体中，它们指向相反方向，几乎相互抵消。尽管磁外观显得“安静”，反铁磁体内部却拥有丰富而快速的动力学。
+
+在一项发表于 *Chinese Physics B* 的研究中，我们用微磁学模拟研究了自旋波如何在反铁磁薄膜中传播。
+
+自旋波是磁矩的集体振荡，可以在不需要电荷移动的情况下输运能量和信息。其行为由多种相互竞争的磁相互作用共同决定，包括短程交换作用和长程磁偶极作用。
+
+![反铁磁薄膜中的自旋波](/images/news/afm-spin-waves.png)
+
+*图 4. 反铁磁薄膜中的自旋波色散与模式分布：垂直磁化 (a) 与面内磁化 (b, c)。红色与蓝色曲线表示净磁化在两个横向方向上的投影。*
+
+研究探讨了这些相互作用如何共同塑造薄膜几何中的自旋波性质。数值模拟使人们能够直观看到磁动力学，并研究自旋波频率与波长之间的关系。
+
+理解这些基本性质是发展反铁磁磁振子学的重要一步。这一新兴领域希望利用反铁磁体极快的动力学，为未来信息技术提供新的可能。
+
+**参考文献：** J. Wang and J. Xiao, “Micromagnetic study of the dipolar-exchange spin waves in antiferromagnetic thin films,” *Chinese Physics B* **34**, 107505 (2025). [DOI](https://doi.org/10.1088/1674-1056/addaa4)`,
+    },
+  },
+  {
+    slug: 'polarization-dissipation',
+    date: '2025-04-18',
+    tag: 'magnonics',
+    image: '/images/news/polarization-dissipation.png',
+    title: {
+      en: 'How the Shape of a Spin Wave Affects Its Energy Loss',
+      zh: '自旋波的“形状”如何影响能量耗散',
+    },
+    summary: {
+      en: 'The ellipticity and orientation of spin-wave polarization are linked to how quickly magnetic energy dissipates.',
+      zh: '自旋波偏振的椭圆率与取向，与磁能耗散的快慢密切相关。',
+    },
+    original: 'en',
+    body: {
+      en: `When a spinning top gradually slows down, it loses energy through friction. Magnetic moments undergoing precession experience a similar process, known as magnetic damping. But does the shape of their motion influence how quickly energy is lost?
+
+In a study published in *Physical Review B*, we investigated the fundamental connection between spin-wave polarization and dissipation.
+
+A spin wave consists of magnetic moments precessing collectively around their equilibrium directions. During this motion, the tip of each magnetic moment may trace a circle or an ellipse. This geometrical property is known as spin-wave polarization.
+
+![Connection between spin-wave polarization and dissipation](/images/news/polarization-dissipation.png)
+
+*Figure 2. Magnetization trajectories in the complex plane for two coupled macrospins. Top row: without Gilbert damping (α = 0), the two trajectories remain in phase. Bottom row: with damping (α = 0.2), a phase delay appears and the trajectory becomes elliptical. Right- and left-handed components are shown separately.*
+
+The study establishes a connection between the geometry of magnetic motion and its dissipative behavior. This provides a physical perspective on why different spin-wave modes can exhibit different decay rates, even within the same magnetic material.
+
+Energy dissipation is one of the major challenges in developing spin-wave-based information technologies. Understanding its relationship with polarization may offer new opportunities for controlling spin-wave lifetimes through the design of magnetic structures and their dynamical modes.
+
+**Publication:** Y. Wang, J. Wang, R. Ma, and J. Xiao, “Connection between spin-wave polarization and dissipation,” *Physical Review B* **111**, 134431 (2025). [DOI](https://doi.org/10.1103/PhysRevB.111.134431)`,
+      zh: `陀螺逐渐慢下来时，会通过摩擦损失能量。发生进动的磁矩也经历类似的过程，称为磁阻尼。但进动轨迹的“形状”是否会影响能量耗散的快慢？
+
+在一项发表于 *Physical Review B* 的研究中，我们考察了自旋波偏振与耗散之间的基本联系。
+
+自旋波是磁矩围绕平衡方向集体进动的结果。在这种运动中，每个磁矩的端点可能画出一个圆或一个椭圆。这一几何性质称为自旋波偏振。
+
+![自旋波偏振与耗散的联系](/images/news/polarization-dissipation.png)
+
+*图 2. 两个耦合宏自旋在复平面中的磁化轨迹。上排：无 Gilbert 阻尼（α = 0）时两条轨迹保持一致相位；下排：有阻尼（α = 0.2）时出现相位延迟，轨迹变为椭圆。图中分别给出右旋与左旋分量。*
+
+研究建立了磁运动几何与耗散行为之间的联系，从物理上解释了为什么即使在同一磁性材料中，不同自旋波模式也可以有不同的衰减速率。
+
+能量耗散是发展自旋波信息技术的主要挑战之一。理解耗散与偏振的关系，或许能让我们通过设计磁结构及其动力学模式来调控自旋波寿命。
+
+**参考文献：** Y. Wang, J. Wang, R. Ma, and J. Xiao, “Connection between spin-wave polarization and dissipation,” *Physical Review B* **111**, 134431 (2025). [DOI](https://doi.org/10.1103/PhysRevB.111.134431)`,
+    },
+  },
+  {
+    slug: 'alternating-spintronics',
+    date: '2026-01-09',
+    tag: 'transport',
+    image: '/images/news/alternating-spintronics.png',
+    title: {
+      en: 'When a Spin Valve Behaves Like a Capacitor',
+      zh: '当自旋阀表现得像电容器',
+    },
+    summary: {
+      en: 'Under an alternating drive, a spin valve can exhibit capacitor-like behavior and serve as a compact spintronic resonator.',
+      zh: '在交流驱动下，自旋阀可以表现出类似电容的行为，并用作紧凑的自旋电子谐振器。',
+    },
+    original: 'en',
+    body: {
+      en: `Spin valves are among the most important inventions in spintronics. Their ability to change electrical resistance depending on the relative orientation of magnetic layers has revolutionized magnetic sensing and data storage. But what happens when a spin valve is driven by an alternating current?
+
+In a Letter published in *Physical Review B*, we explored a less familiar aspect of spin valves—their capacitive behavior under alternating electrical signals.
+
+In conventional electronics, resistors dissipate energy, while capacitors temporarily store and release it. Spin valves are traditionally understood primarily as magnetically controlled resistors. Under alternating driving conditions, however, their dynamical response can give rise to capacitor-like electrical behavior.
+
+![Capacitive behavior of spin valves](/images/news/alternating-spintronics.png)
+
+*Figure 2. Impedance of a spin valve. (a, b) Magnitude and phase of Z in the parallel and antiparallel configurations. (c, d) Magnitude and argument of Z versus driving frequency, showing the capacitive-like response at low frequencies and the transition to resistive behavior.*
+
+The work further explores how this capacitive response can be harnessed in resonator designs, extending the functionality of spin valves beyond their conventional resistive applications.
+
+By bringing the concepts of alternating-current electronics into spintronics, this research opens a new perspective on designing multifunctional magnetic devices for signal processing and frequency-dependent electronic applications.
+
+**Publication:** Y. Liu and J. Xiao, “Alternating spintronics: Capacitive behavior of spin valves and resonator applications,” *Physical Review B* **113**, L020403 (2026). [DOI](https://doi.org/10.1103/c6b8-mrds)`,
+      zh: `自旋阀是自旋电子学中最重要的发明之一。它能够根据磁性层相对取向改变电阻，深刻改变了磁传感与数据存储。但当自旋阀受到交流驱动时，会发生什么？
+
+在一篇发表于 *Physical Review B* 的快报中，我们探讨了自旋阀一个不太为人熟知的方面——它在交流电信号下的电容行为。
+
+在传统电路中，电阻耗散能量，而电容则暂时储存并释放能量。自旋阀通常被理解为磁控电阻。然而在交流驱动下，其动力学响应可以产生类似电容的电学行为。
+
+![自旋阀的电容行为](/images/news/alternating-spintronics.png)
+
+*图 2. 自旋阀的阻抗。(a, b) 平行与反平行构型下 Z 的幅值与相位；(c, d) Z 的幅值与辐角随驱动频率的变化，显示低频下的类电容响应以及向电阻行为的转变。*
+
+这项工作进一步探索了如何把这种电容响应用于谐振器设计，将自旋阀的功能拓展到传统电阻应用之外。
+
+通过把交流电子学的概念引入自旋电子学，这项研究为设计用于信号处理和频率相关应用的多功能磁性器件提供了新视角。
+
+**参考文献：** Y. Liu and J. Xiao, “Alternating spintronics: Capacitive behavior of spin valves and resonator applications,” *Physical Review B* **113**, L020403 (2026). [DOI](https://doi.org/10.1103/c6b8-mrds)`,
+    },
+  },
+  {
+    slug: 'spin-wave-polarization',
+    date: '2026-07-01',
+    tag: 'magnonics',
+    image: '/images/news/spin-wave-polarization.png',
+    title: {
+      en: 'Uncovering the Hidden Geometry of Spin Waves',
+      zh: '揭示自旋波偏振的几何结构',
+    },
+    summary: {
+      en: 'Spin-wave polarization is more than a picture of precession: its ellipticity, orientation, and rotation direction are fingerprints of the magnetic environment.',
+      zh: '自旋波偏振不只是进动轨迹的图像：它的椭圆率、取向与旋转方向都是磁环境的“指纹”。',
+    },
+    original: 'en',
+    body: {
+      en: `Light waves can be linearly, circularly, or elliptically polarized. Less well known is that spin waves—the collective oscillations of magnetic moments—also possess polarization, with a rich geometrical structure of their own.
+
+In a study published in the *Journal of Magnetism and Magnetic Materials*, we took a closer look at the physical origins of spin-wave polarization in ferromagnets.
+
+When a magnetic moment is disturbed from its equilibrium direction, it begins to precess. In an idealized environment, this motion may trace a perfect circle. In real magnetic systems, however, different magnetic interactions can distort the trajectory into an ellipse and influence its orientation.
+
+![Anatomy of spin-wave polarization](/images/news/spin-wave-polarization.png)
+
+*Figure 1. How different magnetic interactions shape spin-wave polarization: magnetic field, uniaxial anisotropy, Heisenberg exchange, Dzyaloshinskii–Moriya interaction, and magnetic dipole–dipole interaction. Each panel illustrates the resulting precession trajectory.*
+
+The study examines how the underlying magnetic environment shapes these polarization properties, providing a physical framework for understanding the geometry of spin-wave motion.
+
+Polarization is more than a geometrical curiosity. It is closely related to how spin waves interact with other excitations, transfer angular momentum, and dissipate energy. A deeper understanding of its origins could therefore provide additional ways to manipulate spin waves in future magnonic devices.
+
+**Publication:** Y. Wang, R. Ma, and J. Xiao, “Anatomy of spin wave polarization in ferromagnets,” *Journal of Magnetism and Magnetic Materials* **649**, 174112 (2026). [DOI](https://doi.org/10.1016/j.jmmm.2026.174112)`,
+      zh: `光波可以是线偏振、圆偏振或椭圆偏振。较少人知道的是，磁矩的集体振荡——自旋波——同样具有偏振，并且拥有丰富的几何结构。
+
+在一项发表于 *Journal of Magnetism and Magnetic Materials* 的研究中，我们仔细考察了铁磁体中自旋波偏振的物理起源。
+
+当磁矩偏离平衡方向时，它会开始进动。在理想环境中，这种运动可能画出一个完美的圆。但在真实磁性系统中，不同磁相互作用会使轨迹变成椭圆，并影响其取向。
+
+![自旋波偏振的几何结构](/images/news/spin-wave-polarization.png)
+
+*图 1. 不同磁相互作用如何塑造自旋波偏振：磁场、单轴各向异性、Heisenberg 交换、Dzyaloshinskii–Moriya 相互作用以及磁偶极相互作用。每个子图展示相应的进动轨迹。*
+
+研究考察了底层磁环境如何塑造这些偏振性质，为理解自旋波运动的几何提供了物理框架。
+
+偏振不仅是一个几何问题。它与自旋波如何与其他激发相互作用、如何传递角动量以及如何耗散能量密切相关。更深入地理解其起源，有望为未来磁振子器件提供更多操控自旋波的手段。
+
+**参考文献：** Y. Wang, R. Ma, and J. Xiao, “Anatomy of spin wave polarization in ferromagnets,” *Journal of Magnetism and Magnetic Materials* **649**, 174112 (2026). [DOI](https://doi.org/10.1016/j.jmmm.2026.174112)`,
+    },
+  },
+  {
+    slug: 'dissipative-synchronization',
+    date: '2026-09-14',
+    tag: 'dynamics',
+    image: '/images/news/dissipative-synchronization.png',
+    title: {
+      en: 'How Energy Loss Can Help Oscillators Synchronize',
+      zh: '能量耗散如何帮助振子同步',
+    },
+    summary: {
+      en: 'Dissipative coupling can bring oscillators into synchrony, showing that energy loss can create collective order rather than only destroy it.',
+      zh: '耗散耦合可以让振子走向同步，表明能量损失不仅能破坏秩序，也能促成集体协调。',
+    },
+    original: 'en',
+    body: {
+      en: `Fireflies flashing in unison, audiences clapping in rhythm, and pendulum clocks swinging together are all familiar examples of synchronization. Despite their differences, these phenomena share a common principle: interacting oscillators can spontaneously organize themselves into a collective rhythm.
+
+In a study in *Physical Review E*, we investigated how synchronization can be enhanced through an apparently counterintuitive mechanism—dissipative coupling.
+
+Dissipation is usually associated with the loss of energy and is often considered undesirable. However, when oscillators interact through a shared dissipative process, energy loss can also influence their relative motion and promote collective order.
+
+![Synchronization enhanced by dissipative coupling](/images/news/dissipative-synchronization.png)
+
+*Figure 1. Experimental verification with coupled LC resonators. (a) Circuit schematic of the two nonlinear LC resonators coupled through a shared element. (b, c) Measured synchronization phase diagrams for weak and strong nonlinearity, showing the regions of synchronized and unsynchronized motion.*
+
+The research highlights how dissipation, rather than simply weakening oscillations, can play a constructive role in bringing interacting oscillators into synchronization.
+
+These findings offer insights into the collective behavior of dynamical systems and may inspire new approaches to designing synchronized oscillator networks, coherent signal sources, and oscillator-based computing architectures.
+
+**Publication:** X. Zeng, J. Wang, and J. Xiao, “Synchronization enhancement by dissipative coupling,” *Physical Review E* **114**, 034210 (2026). [DOI](https://doi.org/10.1103/48xl-kkq1)`,
+      zh: `萤火虫同步闪烁、观众齐声鼓掌、钟摆步调一致，都是我们熟悉的同步现象。尽管表现各异，它们背后有一个共同原理：相互作用的振子可以自发组织成集体的节奏。
+
+在一项发表于 *Physical Review E* 的研究中，我们探讨了如何通过一种看似反直觉的机制——耗散耦合——来增强同步。
+
+耗散通常与能量损失联系在一起，往往被视为不利因素。然而，当振子通过共同的耗散过程发生相互作用时，能量损失也可以影响它们的相对运动，并促进集体秩序。
+
+![耗散耦合增强同步](/images/news/dissipative-synchronization.png)
+
+*图 1. 耦合 LC 谐振腔的实验验证。(a) 两个非线性 LC 谐振腔通过共享元件耦合的电路示意；(b, c) 弱非线性与强非线性下测得的同步相图，显示同步与不同步区域。*
+
+这项研究说明，耗散并不只是削弱振荡，它还可以在促使相互作用振子同步方面发挥建设性作用。
+
+这些发现有助于理解动力系统的集体行为，并可能启发同步振子网络、相干信号源以及基于振子的计算架构的新设计。
+
+**参考文献：** X. Zeng, J. Wang, and J. Xiao, “Synchronization enhancement by dissipative coupling,” *Physical Review E* **114**, 034210 (2026). [DOI](https://doi.org/10.1103/48xl-kkq1)`,
+    },
+  },
+  {
+    slug: 'wang-liu-phd-defense',
+    date: '2026-06-01',
+    tag: 'milestones',
+    image: '/images/news/jiongjie-wang-defense.jpg',
+    title: {
+      en: 'Jiongjie Wang and Yunwen Liu defend their PhD theses',
+      zh: '王炯杰、刘允文博士论文答辩',
+    },
+    summary: {
+      en: 'Jiongjie Wang and Yunwen Liu successfully defended their PhD theses. Congratulations to both!',
+      zh: '王炯杰与刘允文顺利完成博士论文答辩，祝贺两位！',
+    },
+    original: 'zh',
+    body: {
+      zh: `2026 年 6 月 1 日，王炯杰、刘允文两位同学顺利完成博士论文答辩。
+
+![王炯杰博士论文答辩合影](/images/news/jiongjie-wang-defense.jpg)
+
+*图 1. 王炯杰博士论文答辩合影（2026 年 6 月 1 日）。*
+
+![刘允文博士论文答辩合影](/images/news/yunwen-liu-defense.jpg)
+
+*图 2. 刘允文博士论文答辩合影（2026 年 6 月 1 日）。*
+
+祝贺两位博士！`,
+      en: `On 1 June 2026, Jiongjie Wang and Yunwen Liu successfully defended their PhD theses.
+
+![Group photo after Jiongjie Wang’s PhD defense](/images/news/jiongjie-wang-defense.jpg)
+
+*Figure 1. Group photo after Jiongjie Wang’s PhD defense (1 June 2026).*
+
+![Group photo after Yunwen Liu’s PhD defense](/images/news/yunwen-liu-defense.jpg)
+
+*Figure 2. Group photo after Yunwen Liu’s PhD defense (1 June 2026).*
+
+Congratulations to both!`,
+    },
+  },
+  {
+    slug: 'yutian-wang-phd-defense',
+    date: '2025-11-26',
+    tag: 'milestones',
+    image: '/images/news/yutian-wang-defense.jpg',
+    title: {
+      en: 'Yutian Wang defends his PhD thesis and heads to Tohoku University',
+      zh: '王昱天博士论文答辩，将赴东北大学开展博士后研究',
+    },
+    summary: {
+      en: 'Yutian Wang successfully defended his PhD thesis. Congratulations! He is heading to Prof. Gerrit Bauer’s group at Tohoku University for a postdoc.',
+      zh: '王昱天顺利完成博士论文答辩，祝贺！他即将前往日本东北大学 Gerrit Bauer 教授课题组从事博士后研究。',
+    },
+    original: 'zh',
+    body: {
+      zh: `2025 年 11 月 26 日，王昱天同学顺利完成博士论文答辩。
+
+![王昱天博士论文答辩现场](/images/news/yutian-wang-defense.jpg)
+
+*图 1. 王昱天博士论文答辩现场（2025 年 11 月 26 日）。*
+
+祝贺王昱天博士！他即将前往日本东北大学 Gerrit Bauer 教授课题组从事博士后研究。`,
+      en: `On 26 November 2025, Yutian Wang successfully defended his PhD thesis.
+
+![Yutian Wang presenting at his PhD defense](/images/news/yutian-wang-defense.jpg)
+
+*Figure 1. Yutian Wang presenting at his PhD defense (26 November 2025).*
+
+Congratulations, Dr. Wang! He is heading to Prof. Gerrit Bauer’s group at Tohoku University for a postdoctoral position.`,
     },
   },
 ];

@@ -41,6 +41,7 @@ const year = new Date().getFullYear();
 
     <div class="footer-bottom">
       <span>© {year} Group X, Fudan University.</span>
+      <span>{lang === 'zh' ? '网站由 opencode + deepseek 构建。' : 'Built with opencode + deepseek.'}</span>
       <span><a href={SITE.links.scholar} target="_blank" rel="noopener">Google Scholar</a> · <a href={SITE.links.webofscience} target="_blank" rel="noopener">Web of Science</a> · <a href={SITE.links.researchgate} target="_blank" rel="noopener">ResearchGate</a> · <a href="http://www.physics.fudan.edu.cn/tps/outreach/SpinSeminars/" target="_blank" rel="noopener">Spin Seminars</a> · <a href="http://www.physics.fudan.edu.cn/tps/people/jxiao/" target="_blank" rel="noopener">{lang === 'zh' ? '旧版网站' : 'Old website'}</a></span>
     </div>
   </div>

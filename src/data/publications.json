@@ -1,5 +1,15 @@
 [
   {
+    "type": "article",
+    "field": "spin-dynamics",
+    "year": 2026,
+    "authors": "Zeng, X., Wang, J. & Xiao, J.",
+    "title": "Synchronization enhancement by dissipative coupling",
+    "venue": "Phys. Rev. E",
+    "details": "114, 034210 (2026)",
+    "url": "https://doi.org/10.1103/48xl-kkq1"
+  },
+  {
     "type": "preprint",
     "year": 2026,
     "authors": "Xia, Z., Ma, R., Shu, C., Yuan, H. & Xiao, J.",

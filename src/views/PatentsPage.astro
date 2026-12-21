@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ui, type Lang } from '../i18n/ui';
+import { patents } from '../data/patents';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${t.patents.title} — ${lang === 'zh' ? 'Group X · 复旦大学' : 'Group X · Fudan University'}`}
+  description={t.patents.lede}
+>
+  <header class="page-header">
+    <div class="container container--narrow">
+      <h1>{t.patents.title}</h1>
+      <p class="lede">{t.patents.lede}</p>
+      <p class="page-meta">{patents.length} {t.patents.count}</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="info-list">
+        {patents.map((patent) => (
+          <article class="info-item">
+            <p class="info-meta">
+              {patent.number}
+              {patent.application && <> · {t.patents.application}{' '}{patent.application}</>}
+              {patent.note && <> · {patent.note[lang]}</>}
+            </p>
+            {patent.title && <h3>{patent.title[lang]}</h3>}
+            {patent.inventors && <p class="info-sub">{patent.inventors}</p>}
+            {(patent.filed || patent.granted) && (
+              <p class="small">
+                {patent.filed && <>{t.patents.filed}{' '}{patent.filed}</>}
+                {patent.filed && patent.granted && ' · '}
+                {patent.granted && <>{t.patents.granted}{' '}{patent.granted}</>}
+              </p>
+            )}
+          </article>
+        ))}
+      </div>
+      <p class="note">{t.patents.note}</p>
+    </div>
+  </section>
+</BaseLayout>

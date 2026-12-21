@@ -3,7 +3,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PublicationItem from '../components/PublicationItem.astro';
 import { ui, type Lang } from '../i18n/ui';
 import { publicationCounts, publicationFieldGroups, publicationYearGroups } from '../data/publications';
-import { patents } from '../data/patents';
 import { SITE } from '../consts';
 
 interface Props {
@@ -26,7 +25,7 @@ const fieldGroups = publicationFieldGroups();
       <h1>{t.pubs.title}</h1>
       <p class="lede">{t.pubs.lede}</p>
       <p class="page-meta">
-        {publicationCounts.all} {lang === 'zh' ? '篇' : 'entries'} · <a href="#patents">{patents.length} {lang === 'zh' ? '项专利' : 'patents'}</a> · {publicationCounts.since}–{new Date().getFullYear()} ·
+        {publicationCounts.all} {lang === 'zh' ? '篇' : 'entries'} · {publicationCounts.since}–{new Date().getFullYear()} ·
         <a href={SITE.links.scholar} target="_blank" rel="noopener">{t.pubs.scholar}</a> ·
         <a href={SITE.links.webofscience} target="_blank" rel="noopener">{t.pubs.wos}</a>
       </p>
@@ -70,31 +69,6 @@ const fieldGroups = publicationFieldGroups();
       </div>
 
       <p class="pub-empty" id="pub-empty" hidden>{t.pubs.noResults}</p>
-
-      <section class="info-section" id="patents">
-        <h2>{t.research.patentsHeading}</h2>
-        <p class="small">{t.research.patentsNote}</p>
-        <div class="info-list">
-          {patents.map((patent) => (
-            <article class="info-item">
-              <p class="info-meta">
-                {patent.number}
-                {patent.application && <> · {lang === 'zh' ? '申请号' : 'Application'}{' '}{patent.application}</>}
-                {patent.note && <> · {patent.note[lang]}</>}
-              </p>
-              {patent.title && <h3>{patent.title[lang]}</h3>}
-              {patent.inventors && <p class="info-sub">{patent.inventors}</p>}
-              {(patent.filed || patent.granted) && (
-                <p class="small">
-                  {patent.filed && <>{t.research.filed}{' '}{patent.filed}</>}
-                  {patent.filed && patent.granted && ' · '}
-                  {patent.granted && <>{t.research.granted}{' '}{patent.granted}</>}
-                </p>
-              )}
-            </article>
-          ))}
-        </div>
-      </section>
     </div>
   </section>
 </BaseLayout>

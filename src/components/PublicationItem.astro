@@ -1,0 +1,37 @@
+---
+import type { Publication } from '../data/publications';
+import { ui, type Lang } from '../i18n/ui';
+
+interface Props {
+  publication: Publication;
+  lang: Lang;
+}
+
+const { publication, lang } = Astro.props;
+const t = ui[lang];
+const authors = publication.authors.replace(/Xiao,\s*J\./g, '<strong>Xiao, J.</strong>');
+const typeLabel =
+  publication.type === 'preprint'
+    ? t.pubs.typePreprint
+    : publication.type === 'chapter'
+      ? t.pubs.typeChapter
+      : '';
+---
+
+<article
+  class="pub-item"
+  data-year={publication.year}
+  data-field={publication.field}
+  data-search={`${publication.title} ${publication.authors} ${publication.venue} ${publication.year}`.toLowerCase()}
+>
+  {typeLabel && <p class="pub-kind">{typeLabel}</p>}
+  <h3 class="pub-title">
+    {publication.url ? <a href={publication.url} target="_blank" rel="noopener">{publication.title}</a> : publication.title}
+  </h3>
+  <p class="pub-meta">
+    <span set:html={authors} />
+    {publication.venue && <> · <em>{publication.venue}</em>{publication.details ? `, ${publication.details}` : ''}</>}
+    {!publication.venue && publication.details && <> {publication.details}</>}
+    {publication.url && <> · <a href={publication.url} target="_blank" rel="noopener">{t.pubs.doi}</a></>}
+  </p>
+</article>

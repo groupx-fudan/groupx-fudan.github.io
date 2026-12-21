@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ui, type Lang } from '../i18n/ui';
+import { localizePath } from '../i18n/utils';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+
+<BaseLayout lang={lang} title="404 — Group X" noindex>
+  <section class="notfound">
+    <div class="container container--narrow">
+      <h1>{t.notfound.title}</h1>
+      <p class="lede">{t.notfound.body}</p>
+      <p><a class="button" href={localizePath('/', lang)}>{t.notfound.cta}</a></p>
+      {lang === 'en' && <p class="small">中文页面请访问 <a href={localizePath('/', 'zh')}>Group X 中文首页</a>。</p>}
+    </div>
+  </section>
+</BaseLayout>

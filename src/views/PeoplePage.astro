@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import MemberAvatar from '../components/MemberAvatar.astro';
+import { ui, type Lang } from '../i18n/ui';
+import { asset } from '../i18n/utils';
+import { currentMembers, alumni, pi, type Member } from '../data/members';
+import { groupPhotos } from '../data/groupPhotos';
+import { SITE } from '../consts';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+const graduates = currentMembers.filter((m) => m.role === 'graduate');
+const undergraduates = currentMembers.filter((m) => m.role === 'undergrad');
+
+const primaryName = (member: Member) => member.name[lang];
+const secondaryName = (member: Member) => (lang === 'zh' ? member.name.en : member.name.zh);
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${t.people.title} — ${lang === 'zh' ? 'Group X · 复旦大学' : 'Group X · Fudan University'}`}
+  description={t.people.lede}
+>
+  <header class="page-header">
+    <div class="container">
+      <h1>{t.people.title}</h1>
+      <p class="lede">{t.people.lede}</p>
+      <p class="page-meta">{currentMembers.length + 1} {lang === 'zh' ? '位成员' : 'members'} · {alumni.length} {lang === 'zh' ? '位校友' : 'alumni'} · Fudan University</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="pi-block">
+        <img class="pi-photo" src={asset(pi.photo ?? '/images/logo-x.png')} alt={t.people.piName} loading="eager" decoding="async" />
+        <div>
+          <h2 class="pi-name">{t.people.piName} <span>{t.people.piChinese}</span></h2>
+          <p class="pi-role">{t.people.piTitle}</p>
+          <p class="pi-education">{t.people.piEducation}</p>
+          <p class="pi-contact">
+            {SITE.email}<br />
+            {lang === 'zh'
+              ? '江湾校区物理楼 S528，上海市淞沪路 2005 号，200438'
+              : 'Physics Building S528, Jiangwan Campus, 2005 Songhu Road, Shanghai 200438'}
+          </p>
+          <p class="pi-links">
+            <a href={SITE.links.scholar} target="_blank" rel="noopener">Google Scholar</a>
+            <a href={SITE.links.webofscience} target="_blank" rel="noopener">Web of Science</a>
+            <a href={SITE.links.researchgate} target="_blank" rel="noopener">ResearchGate</a>
+          </p>
+        </div>
+      </div>
+
+      <section class="subsection">
+        <h2>{t.people.graduate}</h2>
+        <div class="member-grid">
+          {graduates.map((member) => (
+            <div class="member-card">
+              <MemberAvatar member={member} />
+              <p class="member-name">{primaryName(member)}</p>
+              <p class="member-zh">{secondaryName(member)} · {member.years}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {undergraduates.length > 0 && (
+        <section class="subsection">
+          <h2>{t.people.undergraduate}</h2>
+          <div class="member-grid">
+            {undergraduates.map((member) => (
+              <div class="member-card">
+                <MemberAvatar member={member} />
+                <p class="member-name">{primaryName(member)}</p>
+                <p class="member-zh">{secondaryName(member)} · {member.years}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <p class="open-note">{t.people.postdocOpen}</p>
+
+      <section class="subsection" id="alumni">
+        <h2>{t.people.alumniHeading}</h2>
+        <p class="section-intro">{t.people.alumniBody}</p>
+        <div class="alumni-list">
+          {alumni.map((member) => (
+            <div class="alumni-item">
+              <span class="alumni-name">{primaryName(member)} <span>{secondaryName(member)}</span></span>
+              <span class="alumni-meta">{member.roleLabel?.[lang]} · {member.years}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section class="subsection" id="photos">
+        <h2>{t.people.groupPhotosHeading}</h2>
+        <div class="photo-grid">
+          {groupPhotos.map((photo) => (
+            <figure class="photo-card">
+              <img src={asset(photo.image)} alt={`Group X ${photo.year}`} loading="eager" decoding="async" />
+              <figcaption>{photo.year}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
+    </div>
+  </section>
+</BaseLayout>

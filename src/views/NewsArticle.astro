@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ui, type Lang } from '../i18n/ui';
+import { news, newsTags } from '../data/news';
+import { formatDate, localizePath } from '../i18n/utils';
+
+type NewsRendered = (typeof news)[number];
+
+interface Props {
+  item: NewsRendered;
+  lang: Lang;
+  prev?: NewsRendered;
+  next?: NewsRendered;
+}
+
+const { item, lang, prev, next } = Astro.props;
+const t = ui[lang];
+---
+
+<BaseLayout lang={lang} title={`${item.title[lang]} — Group X`} description={item.summary[lang]} image={item.image} type="article">
+  <article>
+    <header class="article-header">
+      <div class="container container--narrow">
+        <a class="back-link" href={localizePath('/news/', lang)}>← {t.news.back}</a>
+        <p class="article-meta">
+          <time datetime={item.date}>{formatDate(item.date, lang)}</time> · {newsTags[item.tag][lang]} · {item.readingTime} {t.news.minRead}
+        </p>
+        <h1>{item.title[lang]}</h1>
+        <p class="lede">{item.summary[lang]}</p>
+      </div>
+    </header>
+
+    <div class="container container--narrow">
+      <div class="article-body" set:html={item.body[lang]} />
+    </div>
+  </article>
+
+  <div class="container container--narrow">
+    {(prev || next) && (
+      <nav class="article-nav" aria-label={lang === 'zh' ? '上下篇' : 'Article navigation'}>
+        {prev && <a href={localizePath(`/news/${prev.slug}/`, lang)}>← {prev.title[lang]}</a>}
+        {next && <a href={localizePath(`/news/${next.slug}/`, lang)}>{next.title[lang]} →</a>}
+      </nav>
+    )}
+  </div>
+</BaseLayout>

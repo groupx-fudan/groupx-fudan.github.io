@@ -1,0 +1,85 @@
+---
+import { NAV, SITE } from '../consts';
+import { ui, type Lang } from '../i18n/ui';
+import { altLangPath, isActive, localizePath } from '../i18n/utils';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+const pathname = Astro.url.pathname;
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href={localizePath('/', lang)} aria-label={t.nav.home}>
+      <span class="brand-mark" aria-hidden="true">X</span>
+      <span class="brand-name">Group X</span>
+      <span class="brand-sub">Fudan University</span>
+    </a>
+
+    <nav class="site-nav" aria-label={lang === 'zh' ? '主导航' : 'Primary navigation'}>
+      {NAV.map((item) => (
+        <a href={localizePath(item.href, lang)} aria-current={isActive(pathname, item.href, lang) ? 'page' : undefined}>
+          {t.nav[item.key]}
+        </a>
+      ))}
+    </nav>
+
+    <div class="header-tools">
+      <div class="lang-switch" role="group" aria-label={t.nav.language}>
+        <a href={altLangPath(pathname, 'en')} aria-current={lang === 'en' ? 'true' : undefined} hreflang="en" lang="en">EN</a>
+        <span aria-hidden="true">/</span>
+        <a href={altLangPath(pathname, 'zh')} aria-current={lang === 'zh' ? 'true' : undefined} hreflang="zh" lang="zh-CN">中</a>
+      </div>
+
+      <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label={t.nav.menu}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobile-nav">
+    <nav aria-label={lang === 'zh' ? '移动导航' : 'Mobile navigation'}>
+      {NAV.map((item) => (
+        <a href={localizePath(item.href, lang)} aria-current={isActive(pathname, item.href, lang) ? 'page' : undefined}>
+          {t.nav[item.key]}
+        </a>
+      ))}
+    </nav>
+    <div class="mobile-nav-footer">
+      <span>{SITE.email}</span>
+      <span>Shanghai · Fudan University</span>
+    </div>
+  </div>
+</header>
+
+<script>
+  const menuButton = document.querySelector<HTMLButtonElement>('.menu-toggle');
+  const mobileNav = document.getElementById('mobile-nav');
+
+  const closeMenu = () => {
+    mobileNav?.classList.remove('is-open');
+    menuButton?.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('menu-open');
+  };
+
+  menuButton?.addEventListener('click', () => {
+    const open = !mobileNav?.classList.contains('is-open');
+    mobileNav?.classList.toggle('is-open', open);
+    menuButton.setAttribute('aria-expanded', String(open));
+    document.body.classList.toggle('menu-open', open);
+  });
+
+  mobileNav?.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') closeMenu();
+  });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 860) closeMenu();
+  });
+</script>

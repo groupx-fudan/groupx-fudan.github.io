@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ui, type Lang } from '../i18n/ui';
+import { researchAreas } from '../data/research';
+import { femm } from '../data/femm';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${t.research.title} — ${lang === 'zh' ? 'Group X · 复旦大学' : 'Group X · Fudan University'}`}
+  description={t.research.lede}
+>
+  <header class="page-header">
+    <div class="container container--narrow">
+      <h1>{t.research.title}</h1>
+      <p class="lede">{t.research.lede}</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container container--narrow">
+      <h2>{t.research.introHeading}</h2>
+      <p class="section-intro">{t.research.introBody}</p>
+
+      <div class="research-list">
+        {researchAreas.map((area) => (
+          <article class="research-entry" id={area.id}>
+            <span class="research-num">{area.index}</span>
+            <div>
+              <h2>{area.title[lang]}</h2>
+              <p>{area.long[lang]}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <div class="methods">
+        <h2>{t.research.methodsHeading}</h2>
+        <p>{t.research.methodsBody}</p>
+      </div>
+
+      <section class="info-section">
+        <h2>{t.research.toolsHeading}</h2>
+        <div class="tool-block">
+          <h3>{femm.title}</h3>
+          <p>{femm.description[lang]}</p>
+          <p class="tool-links">
+            {femm.links.map((link) => <a href={link.url} target="_blank" rel="noopener">{link.label} ↗</a>)}
+          </p>
+        </div>
+      </section>
+    </div>
+  </section>
+</BaseLayout>

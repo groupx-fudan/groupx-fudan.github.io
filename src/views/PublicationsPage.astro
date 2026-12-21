@@ -1,0 +1,181 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PublicationItem from '../components/PublicationItem.astro';
+import { ui, type Lang } from '../i18n/ui';
+import { publicationCounts, publicationFieldGroups, publicationYearGroups } from '../data/publications';
+import { patents } from '../data/patents';
+import { SITE } from '../consts';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+const groups = publicationYearGroups();
+const fieldGroups = publicationFieldGroups();
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${t.pubs.title} — ${lang === 'zh' ? 'Group X · 复旦大学' : 'Group X · Fudan University'}`}
+  description={t.pubs.lede}
+>
+  <header class="page-header">
+    <div class="container">
+      <h1>{t.pubs.title}</h1>
+      <p class="lede">{t.pubs.lede}</p>
+      <p class="page-meta">
+        {publicationCounts.all} {lang === 'zh' ? '篇' : 'entries'} · <a href="#patents">{patents.length} {lang === 'zh' ? '项专利' : 'patents'}</a> · {publicationCounts.since}–{new Date().getFullYear()} ·
+        <a href={SITE.links.scholar} target="_blank" rel="noopener">{t.pubs.scholar}</a> ·
+        <a href={SITE.links.webofscience} target="_blank" rel="noopener">{t.pubs.wos}</a>
+      </p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="search-row">
+        <div class="group-toggle" role="group" aria-label={lang === 'zh' ? '论文分组方式' : 'Group publications'}>
+          <button type="button" data-group-mode="year" aria-pressed="true">{t.pubs.byYear}</button>
+          <button type="button" data-group-mode="field" aria-pressed="false">{t.pubs.byField}</button>
+        </div>
+        <label class="search-box">
+          <span class="sr-only">{t.common.search}</span>
+          <input id="pub-search" type="search" placeholder={t.pubs.searchPlaceholder} autocomplete="off" />
+        </label>
+        <span class="search-count" id="pub-count" data-suffix={t.pubs.count}>{publicationCounts.all} {t.pubs.count}</span>
+      </div>
+
+      <div id="pub-list">
+        <div id="pub-by-year">
+          {groups.map(([year, items]) => (
+            <section class="pub-group" data-year-group={year}>
+              <h2>{year}</h2>
+              <div class="pub-group-items">
+                {items.map((publication) => <PublicationItem publication={publication} lang={lang} />)}
+              </div>
+            </section>
+          ))}
+        </div>
+
+        <div id="pub-by-field" hidden>
+          {fieldGroups.map((group) => (
+            <section class="pub-group" data-field-group={group.id} hidden>
+              <h2>{group.title[lang]}</h2>
+              <div class="pub-group-items" />
+            </section>
+          ))}
+        </div>
+      </div>
+
+      <p class="pub-empty" id="pub-empty" hidden>{t.pubs.noResults}</p>
+
+      <section class="info-section" id="patents">
+        <h2>{t.research.patentsHeading}</h2>
+        <p class="small">{t.research.patentsNote}</p>
+        <div class="info-list">
+          {patents.map((patent) => (
+            <article class="info-item">
+              <p class="info-meta">
+                {patent.number}
+                {patent.application && <> · {lang === 'zh' ? '申请号' : 'Application'}{' '}{patent.application}</>}
+                {patent.note && <> · {patent.note[lang]}</>}
+              </p>
+              {patent.title && <h3>{patent.title[lang]}</h3>}
+              {patent.inventors && <p class="info-sub">{patent.inventors}</p>}
+              {(patent.filed || patent.granted) && (
+                <p class="small">
+                  {patent.filed && <>{t.research.filed}{' '}{patent.filed}</>}
+                  {patent.filed && patent.granted && ' · '}
+                  {patent.granted && <>{t.research.granted}{' '}{patent.granted}</>}
+                </p>
+              )}
+            </article>
+          ))}
+        </div>
+      </section>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const search = document.getElementById('pub-search') as HTMLInputElement | null;
+  const items = Array.from(document.querySelectorAll<HTMLElement>('.pub-item'));
+  const groups = Array.from(document.querySelectorAll<HTMLElement>('.pub-group'));
+  const count = document.getElementById('pub-count');
+  const empty = document.getElementById('pub-empty');
+  const yearView = document.getElementById('pub-by-year');
+  const fieldView = document.getElementById('pub-by-field');
+  const modeButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-group-mode]'));
+
+  const yearTargets = new Map(
+    Array.from(document.querySelectorAll<HTMLElement>('[data-year-group]')).map((group) => [
+      group.dataset.yearGroup,
+      group.querySelector<HTMLElement>('.pub-group-items'),
+    ])
+  );
+  const fieldTargets = new Map(
+    Array.from(document.querySelectorAll<HTMLElement>('[data-field-group]')).map((group) => [
+      group.dataset.fieldGroup,
+      group.querySelector<HTMLElement>('.pub-group-items'),
+    ])
+  );
+
+  let mode = 'year';
+
+  const apply = () => {
+    const query = (search?.value ?? '').trim().toLowerCase();
+    let visible = 0;
+
+    items.forEach((item) => {
+      const show = !query || (item.dataset.search ?? '').includes(query);
+      item.hidden = !show;
+      if (show) visible += 1;
+    });
+
+    groups.forEach((group) => {
+      group.hidden = group.querySelectorAll<HTMLElement>('.pub-item:not([hidden])').length === 0;
+    });
+
+    if (count) count.textContent = `${visible} ${count.dataset.suffix ?? 'entries'}`;
+    if (empty) empty.hidden = visible !== 0;
+  };
+
+  const setMode = (next: string) => {
+    mode = next;
+    if (yearView) yearView.hidden = mode !== 'year';
+    if (fieldView) fieldView.hidden = mode !== 'field';
+
+    modeButtons.forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.dataset.groupMode === mode));
+    });
+
+    items.forEach((item) => {
+      const target =
+        mode === 'year'
+          ? yearTargets.get(item.dataset.year)
+          : fieldTargets.get(item.dataset.field);
+      target?.appendChild(item);
+    });
+
+    apply();
+  };
+
+  modeButtons.forEach((button) => {
+    button.addEventListener('click', () => setMode(button.dataset.groupMode ?? 'year'));
+  });
+
+  search?.addEventListener('input', apply);
+  document.addEventListener('keydown', (event) => {
+    const target = event.target as HTMLElement;
+    if (event.key === '/' && target.tagName !== 'INPUT' && target.tagName !== 'TEXTAREA') {
+      event.preventDefault();
+      search?.focus();
+    }
+  });
+
+  const query = new URLSearchParams(window.location.search).get('q');
+  if (query && search) search.value = query;
+  apply();
+</script>

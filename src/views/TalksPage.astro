@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ui, type Lang } from '../i18n/ui';
+import { talkCounts, talkYearGroups } from '../data/talks';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+const groups = talkYearGroups();
+
+const categoryLabel = (category: string) =>
+  category === 'conference' ? t.talks.categoryInvited : category === 'poster' ? t.talks.categoryPoster : t.talks.categoryOther;
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${t.talks.title} — ${lang === 'zh' ? 'Group X · 复旦大学' : 'Group X · Fudan University'}`}
+  description={t.talks.lede}
+>
+  <header class="page-header">
+    <div class="container container--narrow">
+      <h1>{t.talks.title}</h1>
+      <p class="lede">{t.talks.lede}</p>
+      <p class="page-meta">{talkCounts.all} {t.talks.statLabel} · {t.talks.since}</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container container--narrow">
+      {groups.map(([year, items]) => (
+        <section class="talk-year-block">
+          <h2>{year}</h2>
+          <div>
+            {items.map((talk) => (
+              <article class="talk-item">
+                <h3>{talk.title}</h3>
+                <p class="talk-kind">{categoryLabel(talk.category)}</p>
+                {talk.detailHtml.map((detail) => <p class="talk-details" set:html={detail} />)}
+              </article>
+            ))}
+          </div>
+        </section>
+      ))}
+      <p class="note">{t.talks.note}</p>
+    </div>
+  </section>
+</BaseLayout>

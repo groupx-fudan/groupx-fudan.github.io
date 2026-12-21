@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ui, type Lang } from '../i18n/ui';
+import { news, newsTags } from '../data/news';
+import { archiveNews } from '../data/archiveNews';
+import { formatDate, localizePath } from '../i18n/utils';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${t.news.title} — ${lang === 'zh' ? 'Group X · 复旦大学' : 'Group X · Fudan University'}`}
+  description={t.news.lede}
+>
+  <header class="page-header">
+    <div class="container container--narrow">
+      <h1>{t.news.title}</h1>
+      <p class="lede">{t.news.lede}</p>
+      <p class="page-meta">{news.length} {lang === 'zh' ? '篇记录' : 'notes'} · {news[news.length - 1].date.slice(0, 4)}–{news[0].date.slice(0, 4)}</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="news-list">
+        {news.map((item) => (
+          <a class="news-item" href={localizePath(`/news/${item.slug}/`, lang)}>
+            <time class="news-date" datetime={item.date}>{formatDate(item.date, lang)}</time>
+            <div>
+              <h2>{item.title[lang]}</h2>
+              <p>{item.summary[lang]}</p>
+              <span class="news-tag">{newsTags[item.tag][lang]}</span>
+            </div>
+          </a>
+        ))}
+      </div>
+
+      <details class="archive-details">
+        <summary>{t.news.archiveHeading} · {archiveNews.length}</summary>
+        <p class="small">{t.news.archiveNote}</p>
+        <div class="archive-list">
+          {archiveNews.map((item) => (
+            <a class="archive-item" href={item.url} target="_blank" rel="noopener">
+              <time datetime={item.date}>{formatDate(item.date, lang)}</time>
+              <span>{item.title[lang]} <span class="archive-link">{t.news.archiveLink}</span></span>
+            </a>
+          ))}
+        </div>
+      </details>
+    </div>
+  </section>
+</BaseLayout>

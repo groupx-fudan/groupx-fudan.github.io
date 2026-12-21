@@ -1,0 +1,47 @@
+---
+import { NAV, SITE } from '../consts';
+import { ui, type Lang } from '../i18n/ui';
+import { localizePath, withBase } from '../i18n/utils';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p class="footer-name">Group X</p>
+        <p>{t.footer.tagline}</p>
+      </div>
+
+      <div class="footer-col">
+        <h2>{t.footer.explore}</h2>
+        <ul>
+          {NAV.map((item) => <li><a href={localizePath(item.href, lang)}>{t.nav[item.key]}</a></li>)}
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>{t.footer.contact}</h2>
+        <ul>
+          <li>{SITE.email}</li>
+          <li>{lang === 'zh'
+            ? '江湾校区物理楼 S528，上海市淞沪路 2005 号，200438'
+            : 'Physics Building S528, Jiangwan Campus, 2005 Songhu Road, Shanghai 200438'}</li>
+          <li><a href={localizePath('/feed.xml', lang)}>RSS</a> · <a href={withBase('/sitemap-index.xml')}>Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© {year} Group X, Fudan University.</span>
+      <span><a href={SITE.links.scholar} target="_blank" rel="noopener">Google Scholar</a> · <a href={SITE.links.webofscience} target="_blank" rel="noopener">Web of Science</a> · <a href={SITE.links.researchgate} target="_blank" rel="noopener">ResearchGate</a> · <a href="http://www.physics.fudan.edu.cn/tps/outreach/SpinSeminars/" target="_blank" rel="noopener">Spin Seminars</a> · <a href="http://www.physics.fudan.edu.cn/tps/people/jxiao/" target="_blank" rel="noopener">{lang === 'zh' ? '旧版网站' : 'Old website'}</a></span>
+    </div>
+  </div>
+</footer>

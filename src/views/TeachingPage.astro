@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ui, type Lang } from '../i18n/ui';
+import { fudanCourses, readingCourses } from '../data/teaching';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${t.teaching.title} — ${lang === 'zh' ? 'Group X · 复旦大学' : 'Group X · Fudan University'}`}
+  description={t.teaching.lede}
+>
+  <header class="page-header">
+    <div class="container">
+      <h1>{t.teaching.title}</h1>
+      <p class="lede">{t.teaching.lede}</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h2>{t.teaching.fudanHeading}</h2>
+      <p class="section-intro">{t.teaching.fudanBody}</p>
+      <div class="course-list">
+        {fudanCourses.map((course) => (
+          <article class="course-row">
+            <div>
+              <h3>{course.title[lang]}</h3>
+              <p class="course-alt">{lang === 'zh' ? course.title.en : course.title.zh}</p>
+              {course.level && <p class="course-alt">{course.level[lang]}</p>}
+            </div>
+            <div class="course-terms">
+              {course.terms.map((term) => (
+                <p><strong>{term.label[lang]}</strong> {term.years}{term.note && <span class="course-note"> · {term.note[lang]}</span>}</p>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <section class="subsection">
+        <h2>{t.teaching.groupHeading}</h2>
+        <p class="section-intro">{t.teaching.groupBody}</p>
+        <div class="reading-list">
+          {readingCourses.map((course) => (
+            <article class="reading-row">
+              <span class="reading-term">{course.term[lang]}</span>
+              <div>
+                <h3>{course.title}{course.titleZh && lang === 'zh' && <> <span class="reading-zh">({course.titleZh})</span></>}</h3>
+                <p class="reading-book">{course.reading}</p>
+                {course.participants && (
+                  <details>
+                    <summary>{t.teaching.participants} · {course.participants.length}</summary>
+                    <p>{course.participants.join(' · ')}</p>
+                  </details>
+                )}
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <p class="note">{t.teaching.note}</p>
+    </div>
+  </section>
+</BaseLayout>

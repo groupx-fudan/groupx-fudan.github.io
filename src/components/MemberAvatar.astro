@@ -1,0 +1,22 @@
+---
+import type { Member } from '../data/members';
+import { asset } from '../i18n/utils';
+
+interface Props {
+  member: Member;
+  loading?: 'lazy' | 'eager';
+}
+
+const { member, loading = 'eager' } = Astro.props;
+const initial = member.name.zh ? [...member.name.zh][0] : member.name.en[0];
+---
+
+<div class="member-avatar">
+  {
+    member.photo ? (
+      <img src={asset(member.photo!)} alt={member.name.en} loading={loading} decoding="async" />
+    ) : (
+      <span class="member-avatar__initials" aria-hidden="true">{initial}</span>
+    )
+  }
+</div>

@@ -1,0 +1,88 @@
+---
+import { SITE } from '../consts';
+import type { Lang } from '../i18n/ui';
+import { altLangPath, localizePath, withBase } from '../i18n/utils';
+
+interface Props {
+  lang: Lang;
+  title?: string;
+  description?: string;
+  image?: string;
+  type?: 'website' | 'article';
+  noindex?: boolean;
+}
+
+const {
+  lang,
+  title = lang === 'zh' ? SITE.title.replace('Group X | Fudan University', 'Group X | 复旦大学') : SITE.title,
+  description = SITE.description,
+  image = '/images/logo-x.png',
+  type = 'website',
+  noindex = false,
+} = Astro.props;
+
+const base = Astro.site ?? new URL(SITE.url);
+const canonicalPath = withBase(Astro.url.pathname);
+const canonical = new URL(
+  /\.[a-z0-9]+$/i.test(canonicalPath) ? canonicalPath : canonicalPath.replace(/\/?$/, '/'),
+  base
+);
+const enPath = altLangPath(Astro.url.pathname, 'en');
+const zhPath = altLangPath(Astro.url.pathname, 'zh');
+const imageUrl = new URL(image.startsWith('http') ? image : withBase(image), base);
+const locale = lang === 'zh' ? 'zh_CN' : 'en_US';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Group X',
+  alternateName: 'Group X — Theoretical Spintronics, Fudan University',
+  url: new URL(withBase('/'), base).toString(),
+  logo: new URL(withBase('/images/logo-x.png'), base).toString(),
+  description,
+  email: SITE.email,
+  parentOrganization: {
+    '@type': 'CollegeOrUniversity',
+    name: 'Fudan University',
+  },
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '2005 Songhu Road, Jiangwan Campus',
+    addressLocality: 'Shanghai',
+    postalCode: '200438',
+    addressCountry: 'CN',
+  },
+};
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+<link rel="alternate" hreflang="en" href={new URL(enPath, base)} />
+<link rel="alternate" hreflang="zh" href={new URL(zhPath, base)} />
+<link rel="alternate" hreflang="x-default" href={new URL(enPath, base)} />
+{noindex && <meta name="robots" content="noindex" />}
+
+<meta property="og:type" content={type} />
+<meta property="og:site_name" content="Group X · Fudan University" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={imageUrl} />
+<meta property="og:locale" content={locale} />
+<meta property="og:locale:alternate" content={lang === 'zh' ? 'en_US' : 'zh_CN'} />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={imageUrl} />
+
+<link rel="alternate" type="application/rss+xml" title="Group X — News & notes" href={localizePath('/feed.xml', lang)} />
+<link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
+<link rel="icon" type="image/png" href={withBase('/images/logo-x.png')} />
+<link rel="apple-touch-icon" href={withBase('/images/logo-x.png')} />
+<meta name="theme-color" content="#fbfaf7" />
+<meta name="generator" content={Astro.generator} />
+
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />

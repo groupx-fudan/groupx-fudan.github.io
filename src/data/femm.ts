@@ -27,6 +27,7 @@ export const femm = {
       'Pinning and periodic boundary conditions',
       'Capability to solve multiple independent LLG equations in one region (for example, synthetic antiferromagnets with multiple sublattices)',
       'Multiphysics coupling, including magneto-dipolar, magnetoelastic, magnetoelectric, and magnetothermal coupling',
+      'Frequency-domain micromagnetic simulation: compute spin-wave eigenmodes and dispersions across many frequencies simultaneously, avoiding the time-step and duration constraints of time-domain methods',
     ],
     zh: [
       '基本的 Landau–Lifshitz–Gilbert 形式，包括交换作用与单轴各向异性',
@@ -37,6 +38,7 @@ export const femm = {
       '钉扎边界条件与周期性边界条件',
       '可在同一区域内求解多个独立的 LLG 方程（例如具有多个子晶格的合成反铁磁体）',
       '多物理场耦合，包括磁偶极、磁弹、磁电与磁热耦合',
+      '频域微磁学模拟：可同时计算多个频率下的自旋波本征模与色散，避免时域方法在时间步长与模拟时长上的限制',
     ],
   },
   requirements: {

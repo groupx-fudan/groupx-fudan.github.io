@@ -83,6 +83,16 @@ export const femm = {
   ],
   references: [
     {
+      text: 'Wang, J. & Xiao, J. Micromagnetic study of the dipolar-exchange spin waves in antiferromagnetic thin films. Chinese Phys. B 34, 107505 (2025).',
+      url: 'https://doi.org/10.1088/1674-1056/addaa4',
+      linkLabel: 'DOI',
+    },
+    {
+      text: 'Zhang, J., Yu, W., Chen, X. & Xiao, J. A frequency-domain micromagnetic simulation module based on COMSOL Multiphysics. AIP Advances 13, 055108 (2023).',
+      url: 'https://doi.org/10.1063/5.0143262',
+      linkLabel: 'DOI',
+    },
+    {
       text: 'Yu, W., Xiao, J. & Bauer, G. E. W. A Hopfield neural network in magnetic films with natural learning. arXiv:2101.03016 (2021).',
       url: 'https://arxiv.org/abs/2101.03016',
       linkLabel: 'arXiv',

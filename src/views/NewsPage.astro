@@ -2,7 +2,6 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { ui, type Lang } from '../i18n/ui';
 import { news, newsTags } from '../data/news';
-import { archiveNews } from '../data/archiveNews';
 import { formatDate, localizePath } from '../i18n/utils';
 
 interface Props {
@@ -40,19 +39,6 @@ const t = ui[lang];
           </a>
         ))}
       </div>
-
-      <details class="archive-details">
-        <summary>{t.news.archiveHeading} · {archiveNews.length}</summary>
-        <p class="small">{t.news.archiveNote}</p>
-        <div class="archive-list">
-          {archiveNews.map((item) => (
-            <a class="archive-item" href={item.url} target="_blank" rel="noopener">
-              <time datetime={item.date}>{formatDate(item.date, lang)}</time>
-              <span>{item.title[lang]} <span class="archive-link">{t.news.archiveLink}</span></span>
-            </a>
-          ))}
-        </div>
-      </details>
     </div>
   </section>
 </BaseLayout>

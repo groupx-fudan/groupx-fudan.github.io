@@ -4,6 +4,7 @@ export type NewsTag =
   | 'magnonics'
   | 'transport'
   | 'cavitronics'
+  | 'caloritronics'
   | 'neuromorphic'
   | 'unconventional'
   | 'probabilistic'
@@ -17,6 +18,7 @@ export const newsTags: Record<NewsTag, { en: string; zh: string }> = {
   magnonics: { en: 'Magnonics', zh: '磁振子学' },
   transport: { en: 'Spin transport', zh: '自旋输运' },
   cavitronics: { en: 'Spin cavitronics', zh: '自旋腔电子学' },
+  caloritronics: { en: 'Spin caloritronics', zh: '自旋热电子学' },
   neuromorphic: { en: 'Neuromorphic computing', zh: '神经形态计算' },
   unconventional: { en: 'Unconventional computing', zh: '非常规计算' },
   probabilistic: { en: 'Probabilistic computing', zh: '概率计算' },
@@ -1120,6 +1122,466 @@ Congratulations to both!`,
 *Figure 1. Yutian Wang presenting at his PhD defense (26 November 2025).*
 
 Congratulations, Dr. Wang! He is heading to Prof. Gerrit Bauer’s group at Tohoku University for a postdoctoral position.`,
+    },
+  },
+  {
+    slug: 'spin-seebeck-nature-materials',
+    date: '2010-07-24',
+    tag: 'caloritronics',
+    title: {
+      en: 'Spin Seebeck effect paper published in Nature Materials',
+      zh: '自旋塞贝克效应论文发表于 Nature Materials',
+    },
+    summary: {
+      en: 'Our joint theory–experiment paper on the spin Seebeck effect was published in Nature Materials, together with a related paper and a News & Views piece.',
+      zh: '课题组参与的理论与实验合作论文发表于 Nature Materials，同期还发表了相关论文与 News & Views 评述。',
+    },
+    original: 'en',
+    body: {
+      en: `Our joint theory–experiment paper on the spin Seebeck effect has been published in *Nature Materials*, together with a related paper on the spin Seebeck effect in ferromagnetic semiconductors. The topic also appeared in a *News & Views* article in the same issue.
+
+**Publication:** Uchida, K. et al. Spin Seebeck insulator. *Nature Materials* **9**, 894–897 (2010). [DOI](https://doi.org/10.1038/nmat2856)`,
+      zh: `我们参与的理论与实验合作论文《Spin Seebeck insulator》发表于 *Nature Materials*，同期还发表了关于铁磁半导体中自旋塞贝克效应的相关论文，并配有 *News & Views* 评述。
+
+**参考文献：** Uchida, K. et al. Spin Seebeck insulator. *Nature Materials* **9**, 894–897 (2010). [DOI](https://doi.org/10.1038/nmat2856)`,
+    },
+  },
+  {
+    slug: 'spin-wave-excitation-prl',
+    date: '2012-05-24',
+    tag: 'magnonics',
+    title: {
+      en: 'Spin-wave excitation paper published in PRL',
+      zh: '自旋波激发论文发表于 PRL',
+    },
+    summary: {
+      en: 'A PRL paper predicts a new type of surface spin wave induced by easy-axis surface anisotropy, with a low excitation threshold and large excitation power.',
+      zh: '一篇发表于 PRL 的论文预言了由易轴表面各向异性诱导的新型表面自旋波，其激发阈值低、激发功率大。',
+    },
+    original: 'en',
+    body: {
+      en: `Our paper on spin-wave excitation by spin current in magnetic insulator thin films has been published in *Physical Review Letters*.
+
+The paper predicts a new type of surface spin wave induced by easy-axis surface anisotropy. The required excitation current is small, while the resulting excitation power is large.
+
+**Publication:** Xiao, J. & Bauer, G. E. W. Spin-wave excitation in magnetic insulators by spin-transfer torque. *Phys. Rev. Lett.* **108**, 217204 (2012). [DOI](https://doi.org/10.1103/PhysRevLett.108.217204)`,
+      zh: `我们关于磁性绝缘体薄膜中自旋流激发自旋波的论文发表于 *Physical Review Letters*。
+
+该文预言了由易轴表面各向异性诱导的一类新型表面自旋波：所需的激发电流很小，而产生的激发功率很大。
+
+**参考文献：** Xiao, J. & Bauer, G. E. W. Spin-wave excitation in magnetic insulators by spin-transfer torque. *Phys. Rev. Lett.* **108**, 217204 (2012). [DOI](https://doi.org/10.1103/PhysRevLett.108.217204)`,
+    },
+  },
+  {
+    slug: 'spin-torque-oscillator-prb',
+    date: '2013-02-03',
+    tag: 'dynamics',
+    title: {
+      en: 'Spin-torque oscillator paper published in PRB (Rapid)',
+      zh: '自旋力矩振荡器论文发表于 PRB Rapid',
+    },
+    summary: {
+      en: 'We predicted that a synthetic ferromagnet can be driven into precession by a current without an external magnetic field—a route to field-free spin-torque oscillators.',
+      zh: '我们预言铁磁耦合的合成反铁磁结构可以在无外场条件下被电流驱动进入进动，为无外场自旋力矩振荡器提供了方案。',
+    },
+    original: 'en',
+    body: {
+      en: `Our paper on a field-free spin-torque oscillator using a synthetic ferromagnet has been published in *Physical Review B* as a Rapid Communication.
+
+We predict that a ferromagnetically coupled synthetic ferromagnet can be excited into dynamical precessional states by an applied current without any external magnetic field. Such an oscillator uses current-induced magnetization dynamics and the giant magnetoresistance effect to generate microwave signals, with potential applications in wireless communications.
+
+The work was carried out with Dr. Yan Zhou and Prof. F. C. Zhang at the University of Hong Kong, and Prof. Gerrit Bauer at Tohoku University and TU Delft.
+
+**Publication:** Zhou, Y., Xiao, J., Bauer, G. E. W. & Zhang, F. C. Field-free synthetic-ferromagnet spin torque oscillator. *Phys. Rev. B* **87**, 020409(R) (2013). [DOI](https://doi.org/10.1103/PhysRevB.87.020409)`,
+      zh: `我们关于利用合成反铁磁实现无外场自旋力矩振荡器的论文以快报形式发表于 *Physical Review B*。
+
+我们预言，铁磁耦合的合成反铁磁结构可以在没有外加磁场的情况下，由电流驱动进入动力学进动态。这类振荡器利用电流诱导的磁化动力学与巨磁电阻效应产生微波信号，在无线通信中有潜在应用。
+
+这项工作与香港大学的周艳博士、张富春教授，以及日本东北大学和代尔夫特理工大学的 Gerrit Bauer 教授合作完成。
+
+**参考文献：** Zhou, Y., Xiao, J., Bauer, G. E. W. & Zhang, F. C. Field-free synthetic-ferromagnet spin torque oscillator. *Phys. Rev. B* **87**, 020409(R) (2013). [DOI](https://doi.org/10.1103/PhysRevB.87.020409)`,
+    },
+  },
+  {
+    slug: 'spin-transport-metallic-thin-films',
+    date: '2013-02-22',
+    tag: 'transport',
+    title: {
+      en: 'Spin transport in metallic thin films published in PRB (Rapid)',
+      zh: '金属薄膜自旋输运论文发表于 PRB Rapid',
+    },
+    summary: {
+      en: 'A light-metal film sandwiched between insulators can host a giant spin Hall conductivity and a transverse electric polarization from interfacial spin-orbit coupling.',
+      zh: '夹在两层绝缘体之间的轻金属薄膜可因界面自旋轨道耦合产生巨大的自旋霍尔电导与横向电极化。',
+    },
+    original: 'en',
+    body: {
+      en: `Our paper on spin transport in a metallic thin film sandwiched by insulators has been published in *Physical Review B* as a Rapid Communication.
+
+We predict theoretically that when a normal metallic thin film without bulk spin-orbit coupling—such as Cu or Al—is sandwiched by two insulators, interfacial spin-orbit coupling produces two prominent effects: a giant spin-Hall conductivity from surface scattering and a transverse electric polarization from the spin-dependent phase shift in the spinor wave functions.
+
+The sandwich structure could offer an alternative to heavy metals such as Pt for generating and detecting spin currents. The work was done with Dr. Xuhui Wang and Prof. Aurelien Manchon at KAUST and Prof. Sadamichi Maekawa at JAEA.
+
+**Publication:** Wang, X., Xiao, J., Manchon, A. & Maekawa, S. Spin-Hall conductivity and electric polarization in metallic thin films. *Phys. Rev. B* **87**, 081407(R) (2013). [DOI](https://doi.org/10.1103/PhysRevB.87.081407)`,
+      zh: `我们关于夹层绝缘体金属薄膜中自旋输运的论文以快报形式发表于 *Physical Review B*。
+
+我们从理论上预言：当没有体自旋轨道耦合的普通金属薄膜（如 Cu 或 Al）夹在两层绝缘体之间时，界面自旋轨道耦合会产生两个显著效应——由表面散射引起的巨大自旋霍尔电导，以及由旋量波函数中自旋相关相移导致的横向电极化。
+
+这种夹层结构有望替代 Pt 等重金属，作为自旋流的源与探测器。这项工作与 KAUST 的王旭辉博士、Aurelien Manchon 教授以及日本原子能研究开发机构的前川祯通教授合作完成。
+
+**参考文献：** Wang, X., Xiao, J., Manchon, A. & Maekawa, S. Spin-Hall conductivity and electric polarization in metallic thin films. *Phys. Rev. B* **87**, 081407(R) (2013). [DOI](https://doi.org/10.1103/PhysRevB.87.081407)`,
+    },
+  },
+  {
+    slug: 'dynamical-spin-coupling-quantum-dots',
+    date: '2013-10-29',
+    tag: 'dynamics',
+    title: {
+      en: 'Dynamical spin-spin coupling in quantum dots published in EPL',
+      zh: '量子点动力学自旋耦合论文发表于 EPL',
+    },
+    summary: {
+      en: 'A rotating magnetic field can mediate a tunable, dynamical spin–spin coupling between two quantum dots—distinct from the static RKKY interaction.',
+      zh: '旋转磁场可以在两个量子点之间介导可调的动力学自旋耦合，区别于静态的 RKKY 相互作用。',
+    },
+    original: 'en',
+    body: {
+      en: `Vahram Grigoryan’s paper on the dynamical spin–spin coupling of quantum dots has been published in *Europhysics Letters*.
+
+We predict a new type of indirect dynamical spin–spin interaction between two quantum dots in a common electron continuum bath under a rotating magnetic field. Spin is pumped from one dot into the continuum and absorbed by the other, and vice versa. Unlike the static RKKY coupling, this dynamical interaction is tunable through the rotating field and can be used to construct a controllable Bell state.
+
+Congratulations to Vahram!
+
+**Publication:** Grigoryan, V. & Xiao, J. Dynamical spin-spin coupling of quantum dots. *EPL* **104**, 17008 (2013). [DOI](https://doi.org/10.1209/0295-5075/104/1/17008)`,
+      zh: `Vahram Grigoryan 关于量子点动力学自旋耦合的论文发表于 *Europhysics Letters*。
+
+我们预言，在旋转磁场下，处于共同电子连续谱环境中的两个量子点之间会出现一种新的间接动力学自旋–自旋相互作用：自旋从一个量子点被泵浦到连续谱中，再被另一个量子点吸收，反之亦然。与静态的 RKKY 耦合不同，这种动力学耦合可以通过旋转磁场调节，并可用于构建可控的 Bell 态。
+
+祝贺 Vahram！
+
+**参考文献：** Grigoryan, V. & Xiao, J. Dynamical spin-spin coupling of quantum dots. *EPL* **104**, 17008 (2013). [DOI](https://doi.org/10.1209/0295-5075/104/1/17008)`,
+    },
+  },
+  {
+    slug: 'weichao-yu-joins-group',
+    date: '2013-10-29',
+    tag: 'milestones',
+    title: {
+      en: 'Weichao Yu joins the group',
+      zh: '余伟超加入课题组',
+    },
+    summary: {
+      en: 'Weichao Yu, a graduate of Tongji University, joined Group X in the fall of 2013 to start his PhD studies in spintronics.',
+      zh: '毕业于同济大学的余伟超于 2013 年秋季加入课题组，开始自旋电子学方向的博士研究。',
+    },
+    original: 'en',
+    body: {
+      en: `Mr. Weichao Yu, who graduated from Tongji University, joined our group in the fall of 2013 to begin his PhD studies in spintronics. He will work on magnonics simulation.
+
+Welcome to the group!`,
+      zh: `毕业于同济大学的余伟超同学于 2013 年秋季加入课题组，开始自旋电子学方向的博士研究。他将从事磁振子学模拟工作。
+
+欢迎加入课题组！`,
+    },
+  },
+  {
+    slug: 'spin-wave-excitation-ferromagnetic-insulators',
+    date: '2013-11-07',
+    tag: 'magnonics',
+    title: {
+      en: 'Spin-wave excitation in ferromagnetic insulators published in PRB',
+      zh: '铁磁绝缘体中的自旋波激发论文发表于 PRB',
+    },
+    summary: {
+      en: 'A self-consistent theory of a Pt/YIG bilayer shows how spin-transfer torque and spin pumping excite surface spin waves and lower the threshold current.',
+      zh: 'Pt/YIG 双层的自洽理论表明，自旋转移力矩与自旋泵浦如何共同激发表面自旋波并降低阈值电流。',
+    },
+    original: 'en',
+    body: {
+      en: `Our paper on spin-wave excitation in ferromagnetic insulators by a spin Hall current has been published in *Physical Review B*.
+
+In a Pt/YIG bilayer, a charge current induces a spin Hall current that exerts spin-transfer torque on the YIG magnetization and excites spin waves. We developed a self-consistent theory including spin diffusion in Pt and spin-wave dynamics in YIG with spin pumping and dipole–dipole interaction. Both spin-transfer torque and spin pumping strongly affect surface spin-wave modes, while easy-axis surface anisotropy creates a new type of surface spin wave that lowers the excitation threshold and enhances the output power.
+
+The work was carried out with Dr. Yan Zhou at the University of Hong Kong, Dr. Hujun Jiao and Mr. Yanting Chen at TU Delft, and Prof. Gerrit Bauer at Tohoku University.
+
+**Publication:** Zhou, Y., Jiao, H., Chen, Y., Bauer, G. E. W. & Xiao, J. Current-induced spin-wave excitation in Pt/YIG bilayer. *Phys. Rev. B* **88**, 184403 (2013). [DOI](https://doi.org/10.1103/PhysRevB.88.184403)`,
+      zh: `我们关于自旋霍尔电流在铁磁绝缘体中激发自旋波的论文发表于 *Physical Review B*。
+
+在 Pt/YIG 双层中，电荷电流产生自旋霍尔电流，对 YIG 磁化施加自旋转移力矩并激发出自旋波。我们建立了包含 Pt 中自旋扩散以及 YIG 中自旋波动力学的自洽理论，并考虑了自旋泵浦与偶极–偶极相互作用。研究发现，自旋转移力矩与自旋泵浦都会强烈影响表面自旋波模式，而易轴表面各向异性会诱导出一种新型表面自旋波，从而降低激发阈值电流并增强激发功率。
+
+这项工作与香港大学周艳博士、代尔夫特理工大学的焦虎军博士和陈彦廷同学，以及日本东北大学 Gerrit Bauer 教授合作完成。
+
+**参考文献：** Zhou, Y., Jiao, H., Chen, Y., Bauer, G. E. W. & Xiao, J. Current-induced spin-wave excitation in Pt/YIG bilayer. *Phys. Rev. B* **88**, 184403 (2013). [DOI](https://doi.org/10.1103/PhysRevB.88.184403)`,
+    },
+  },
+  {
+    slug: 'guo-shi-zhou-graduation',
+    date: '2014-06-02',
+    tag: 'milestones',
+    title: {
+      en: 'Wei Guo, Haosheng Shi, and Lingjun Zhou graduate',
+      zh: '郭威、史豪晟、周凌君毕业',
+    },
+    summary: {
+      en: 'Wei Guo, Haosheng Shi, and Lingjun Zhou successfully defended their theses and will move on to teaching and PhD studies.',
+      zh: '郭威、史豪晟、周凌君顺利通过论文答辩，分别赴中学任教和赴美加攻读博士。',
+    },
+    original: 'en',
+    body: {
+      en: `On 27 May 2014, Wei Guo, Haosheng Shi, and Lingjun Zhou successfully defended their theses. All three will graduate this summer.
+
+Guo Wei will teach physics at the international section of Pu Dong Shang De School. Shi Haosheng will continue his PhD studies at North Carolina State University in the USA, and Zhou Lingjun will pursue his PhD at the University of Manitoba in Canada.
+
+Congratulations to all of you!`,
+      zh: `2014 年 5 月 27 日，郭威、史豪晟、周凌君三位同学顺利通过论文答辩，并于当年夏天毕业。
+
+郭威将前往浦东尚德学校国际部担任物理教师；史豪晟将赴美国北卡罗来纳州立大学继续攻读博士；周凌君将赴加拿大曼尼托巴大学攻读博士。
+
+祝贺三位！`,
+    },
+  },
+  {
+    slug: 'spin-pumping-antiferromagnets-prl',
+    date: '2014-08-02',
+    tag: 'afm',
+    title: {
+      en: 'Spin pumping in antiferromagnets published in PRL',
+      zh: '反铁磁自旋泵浦论文发表于 PRL',
+    },
+    summary: {
+      en: 'Contrary to the common expectation, spin pumping from the two compensating sublattices of an antiferromagnet adds constructively rather than cancelling.',
+      zh: '与通常的预期相反，反铁磁体中两个补偿亚晶格的自旋泵浦相互加强而非抵消。',
+    },
+    original: 'en',
+    body: {
+      en: `Our paper predicting significant spin pumping in antiferromagnets has been published in *Physical Review Letters*.
+
+Spin pumping is well known in ferromagnets, but in an antiferromagnet it is often expected to vanish because the two sublattices compensate each other. We argue that this simple picture is wrong: at antiferromagnetic resonance, the two sublattice magnetizations precess in the same direction with a π phase difference, so their spin pumping currents add constructively.
+
+Because antiferromagnetic resonance occurs at terahertz frequencies, the pumped spin current can be much larger than in a ferromagnet for a similar precession cone angle. The work was done with Dr. Ran Cheng and Prof. Qian Niu at UT Austin and Prof. Arne Brataas at NTNU.
+
+**Publication:** Cheng, R., Xiao, J., Niu, Q. & Brataas, A. Spin pumping and spin-transfer torques in antiferromagnets. *Phys. Rev. Lett.* **113**, 057601 (2014). [DOI](https://doi.org/10.1103/PhysRevLett.113.057601)`,
+      zh: `我们预言反铁磁体中存在显著自旋泵浦的论文发表于 *Physical Review Letters*。
+
+铁磁体中的自旋泵浦已为人熟知，但反铁磁体由于两个亚晶格相互补偿，人们通常认为其自旋泵浦会消失。我们指出这一简单图像并不正确：在反铁磁共振时，两个亚晶格的磁化实际上沿同一方向进动，并带有 π 相位差，因此它们的自旋泵浦流相互加强而非抵消。
+
+由于反铁磁共振频率处于太赫兹频段，在相近的进动锥角下，反铁磁自旋泵浦流可以远大于铁磁体。这项工作与得克萨斯大学奥斯汀分校的成然博士、牛谦教授以及挪威科技大学的 Arne Brataas 教授合作完成。
+
+**参考文献：** Cheng, R., Xiao, J., Niu, Q. & Brataas, A. Spin pumping and spin-transfer torques in antiferromagnets. *Phys. Rev. Lett.* **113**, 057601 (2014). [DOI](https://doi.org/10.1103/PhysRevLett.113.057601)`,
+    },
+  },
+  {
+    slug: 'vahram-grigoryan-postdoc',
+    date: '2014-09-02',
+    tag: 'milestones',
+    title: {
+      en: 'Vahram Grigoryan completes his postdoc',
+      zh: 'Vahram Grigoryan 完成博士后研究',
+    },
+    summary: {
+      en: 'Vahram Grigoryan finished his postdoctoral term in August 2014 after working on spin quantum dots and spin transport in magnetic thin films.',
+      zh: 'Vahram Grigoryan 于 2014 年 8 月完成博士后研究，期间从事自旋量子点与磁性薄膜自旋输运研究。',
+    },
+    original: 'en',
+    body: {
+      en: `Vahram, who came from Armenia, joined our group as a postdoctoral fellow in early 2012 and completed several papers on spin quantum dots and spin transport in magnetic thin-film structures.
+
+He finished his postdoctoral term in August 2014 and moved on to join Prof. Ke Xia’s group for another postdoc position. We wish him a successful future!`,
+      zh: `来自亚美尼亚的 Vahram 于 2012 年初加入课题组从事博士后研究，期间完成了多篇关于自旋量子点与磁性薄膜结构中自旋输运的论文。
+
+他于 2014 年 8 月完成博士后工作，随后加入夏钶教授课题组继续博士后研究。祝他未来一切顺利！`,
+    },
+  },
+  {
+    slug: 'spin-hall-effect-surface-roughness',
+    date: '2015-01-08',
+    tag: 'transport',
+    title: {
+      en: 'Spin Hall effect by surface roughness',
+      zh: '表面粗糙度诱导的自旋霍尔效应',
+    },
+    summary: {
+      en: 'Surface roughness in ultrathin light-metal films can drive a spin Hall angle comparable to bulk gold—without heavy elements.',
+      zh: '超薄轻金属薄膜中的表面粗糙度可以产生与体材料金相当的强自旋霍尔角，而无需重元素。',
+    },
+    original: 'en',
+    body: {
+      en: `Lingjun Zhou’s paper on inducing a spin Hall effect merely by a rough surface of a metallic thin film has been published in *Physical Review B*.
+
+The spin Hall effect and its inverse provide an interconversion between spin and charge currents. So far, large effects have relied on heavy elements with strong spin-orbit interaction. We propose a new mechanism using surface roughness in ultrathin films to enhance the spin Hall effect without heavy elements. Our analysis of Cu and Al films suggests that surface roughness can drive a spin Hall angle comparable to bulk Au, arising only from the side-jump contribution rather than skew scattering.
+
+The work was done with Dr. Vahram Grigoryan, Prof. Sadamichi Maekawa, and Dr. Xuhui Wang.
+
+**Publication:** Zhou, L., Grigoryan, V. L., Maekawa, S., Wang, X. & Xiao, J. Spin Hall effect by surface roughness. *Phys. Rev. B* **91**, 045407 (2015). [DOI](https://doi.org/10.1103/PhysRevB.91.045407)`,
+      zh: `周凌君关于仅由金属薄膜表面粗糙度诱导自旋霍尔效应的论文发表于 *Physical Review B*。
+
+自旋霍尔效应及其逆效应实现了自旋流与电荷流之间的相互转换。此前，要实现较大的效应通常依赖于具有强自旋轨道耦合的重元素。我们提出一种利用超薄薄膜表面粗糙度、无需重元素即可增强自旋霍尔效应的新机制。对 Cu 和 Al 薄膜的分析表明，表面粗糙度可以驱动与体材料金相当的自旋霍尔角，且该效应仅来自侧跳（side-jump）贡献而非偏斜散射。
+
+这项工作与 Vahram Grigoryan 博士、前川祯通教授和王旭辉博士合作完成。
+
+**参考文献：** Zhou, L., Grigoryan, V. L., Maekawa, S., Wang, X. & Xiao, J. Spin Hall effect by surface roughness. *Phys. Rev. B* **91**, 045407 (2015). [DOI](https://doi.org/10.1103/PhysRevB.91.045407)`,
+    },
+  },
+  {
+    slug: 'spin-wave-fiber',
+    date: '2016-10-12',
+    tag: 'magnonics',
+    title: {
+      en: 'Spin-wave fiber',
+      zh: '自旋波光纤',
+    },
+    summary: {
+      en: 'A proposed spin-wave fiber confines and guides spin waves by total reflection at magnetic domain walls, in analogy with an optical fiber.',
+      zh: '一项工作提出利用磁畴壁处的全反射来约束和传输自旋波的“自旋波光纤”，类比于光学光纤。',
+    },
+    original: 'en',
+    body: {
+      en: `Weichao Yu and Jin Lan’s second joint paper on a spin-wave fiber has been published in *Physical Review B* as a Rapid Communication.
+
+Continuing our work on novel spin-wave devices, we propose a spin-wave fiber that transmits spin waves via total reflection at magnetic domain walls, mimicking an optical fiber. Magnonics aims to achieve unified information storage and processing using magnons—collective excitations that can propagate with little dissipation—but a unified and scalable platform has been missing.
+
+The work was a collaboration with Dr. Jin Lan, Mr. Weichao Yu, and Prof. Ruqian Wu of our department, with Yu and Lan contributing equally.
+
+**Publication:** Yu, W., Lan, J., Wu, R. & Xiao, J. Magnetic Snell’s law and spin-wave fiber with Dzyaloshinskii–Moriya interaction. *Phys. Rev. B* **94**, 140410(R) (2016). [DOI](https://doi.org/10.1103/PhysRevB.94.140410)`,
+      zh: `余伟超与兰金关于自旋波光纤的第二篇合作论文以快报形式发表于 *Physical Review B*。
+
+延续对新型自旋波器件的探索，我们提出一种自旋波光纤：它利用磁畴壁处的全反射来传输自旋波，类似于光学光纤。磁振子学希望利用磁振子——能够低耗散传播的集体激发——实现信息存储与处理的统一，但一直缺少统一、可扩展的平台。
+
+这项工作由本系的兰金博士、余伟超同学与吴如乾教授合作完成，余伟超与兰金贡献相同。
+
+**参考文献：** Yu, W., Lan, J., Wu, R. & Xiao, J. Magnetic Snell’s law and spin-wave fiber with Dzyaloshinskii–Moriya interaction. *Phys. Rev. B* **94**, 140410(R) (2016). [DOI](https://doi.org/10.1103/PhysRevB.94.140410)`,
+    },
+  },
+  {
+    slug: 'spin-summit-2017',
+    date: '2017-04-28',
+    tag: 'workshop',
+    title: {
+      en: 'Spin Summit 2017 workshop',
+      zh: 'Spin Summit 2017 研讨会',
+    },
+    summary: {
+      en: 'The first Spin Summit workshop brought the spintronics community to Jinggangshan, Jiangxi, in August 2017 for formal and informal discussion.',
+      zh: '首届 Spin Summit 研讨会于 2017 年 8 月在江西井冈山举行，为自旋电子学研究者提供充分的正式与非正式交流机会。',
+    },
+    original: 'en',
+    body: {
+      en: `Spin Summit 2017 is the first workshop of the Spin Summit series, focusing on the fundamental and applied aspects of spintronics.
+
+The meeting took place in August 2017 in the Jinggangshan mountains of Jiangxi Province, China—away from noisy metropolitan areas and an ideal place to escape the summer heat. The workshop aimed to promote effective and mutually beneficial interactions among participants, with plenty of formal and informal discussion time.`,
+      zh: `Spin Summit 2017 是 Spin Summit 系列的首届研讨会，聚焦自旋电子学的基础与应用研究。
+
+会议于 2017 年 8 月在中国江西省井冈山举行。这里远离喧嚣的大都市，也是避暑的理想地点。研讨会旨在通过充分的正式与非正式讨论，促进参会者之间有效而互利的交流。`,
+    },
+  },
+  {
+    slug: 'rashba-spin-orbit-magnetoresistance',
+    date: '2018-01-07',
+    tag: 'transport',
+    title: {
+      en: 'Rashba spin-orbit magnetoresistance by interface engineering',
+      zh: '界面工程调控 Rashba 自旋轨道磁电阻',
+    },
+    summary: {
+      en: 'A Cu/YIG bilayer with a Pt-decorated interface shows the spin-orbit magnetoresistance predicted by Vahram Grigoryan—without relying on a heavy metal.',
+      zh: '界面修饰 Pt 的 Cu/YIG 双层中观测到 Vahram Grigoryan 预言的界面自旋轨道磁电阻，而无需依赖重金属。',
+    },
+    original: 'en',
+    body: {
+      en: `The spin Hall magnetoresistance (SMR) appears in heavy-metal/ferromagnetic-insulator bilayers, where the resistance depends on the magnetization orientation through the (inverse) spin Hall effect in the heavy metal.
+
+In 2014, our former postdoc Vahram Grigoryan predicted a similar magnetoresistance that requires no heavy metal. In light metals such as Cu or Al, inversion-symmetry breaking at the interface creates an interfacial Rashba spin-orbit interaction, which produces the new effect. To test this idea, we collaborated with Prof. Di Wu’s experimental group at Nanjing University. We chose a Cu/YIG bilayer and decorated the interface with scattered Pt islands to enhance the Rashba interaction. Control experiments ruled out an SMR origin, confirming the spin-orbit magnetoresistance predicted earlier.
+
+**Publication:** Zhou, L. et al. Observation of spin-orbit magnetoresistance in metallic thin films on magnetic insulators. *Science Advances* **4**, eaao3318 (2018). [DOI](https://doi.org/10.1126/sciadv.aao3318)`,
+      zh: `自旋霍尔磁电阻（SMR）出现在重金属/铁磁绝缘体双层中，其电阻通过重金属中的（逆）自旋霍尔效应依赖于磁化取向。
+
+2014 年，课题组前博士后 Vahram Grigoryan 预言了一种不需要重金属的类似磁电阻效应。在 Cu、Al 等轻金属中，界面反演对称性破缺会产生界面 Rashba 自旋轨道相互作用，从而产生这一新效应。为验证这一设想，我们与南京大学吴迪教授的实验组合作，选择 Cu/YIG 双层，并在界面修饰分散的 Pt 岛以增强 Rashba 相互作用。对照实验排除了 SMR 的来源，证实了此前预言的界面自旋轨道磁电阻。
+
+**参考文献：** Zhou, L. et al. Observation of spin-orbit magnetoresistance in metallic thin films on magnetic insulators. *Science Advances* **4**, eaao3318 (2018). [DOI](https://doi.org/10.1126/sciadv.aao3318)`,
+    },
+  },
+  {
+    slug: 'weichao-yu-phd-defense',
+    date: '2018-06-01',
+    tag: 'milestones',
+    title: {
+      en: 'Weichao Yu defends his PhD thesis',
+      zh: '余伟超博士论文答辩',
+    },
+    summary: {
+      en: 'On 30 May 2018, Weichao Yu successfully defended his PhD thesis on spin-wave dynamics based on magnetic textures.',
+      zh: '2018 年 5 月 30 日，余伟超以《基于磁结构的自旋波动力学》为题顺利完成博士论文答辩。',
+    },
+    original: 'zh',
+    body: {
+      zh: `2018 年 5 月 30 日，余伟超同学成功举行了他的博士论文答辩。他的博士论文题目是《基于磁结构的自旋波动力学》，全文长达 300 页，囊括了博士期间的多项研究成果。
+
+答辩委员会由北京师范大学夏钶教授，复旦大学金晓峰、吴义政、高春雷教授，同济大学刘要稳教授，南京大学吴镝教授，以及北京航空航天大学于海明教授等七位教授组成。经过报告与质询，答辩委员会一致建议授予余伟超同学博士学位。恭喜余伟超！
+
+合影（左起）：刘要稳、高春雷、金晓峰、夏钶、余伟超、肖江、于海明、吴义政、吴镝。`,
+      en: `On 30 May 2018, Weichao Yu successfully defended his PhD thesis, “Spin-wave dynamics based on magnetic textures.” The thesis ran to about 300 pages and brought together many results from his five years of PhD research.
+
+The committee included Prof. Ke Xia (Beijing Normal University), Prof. Xiaofeng Jin, Prof. Yizheng Wu, and Prof. Chunlei Gao (Fudan University), Prof. Yaowen Liu (Tongji University), Prof. Di Wu (Nanjing University), and Prof. Haiming Yu (Beihang University). After the presentation and questions, the committee unanimously recommended that Weichao be awarded the PhD degree. Congratulations, Weichao!`,
+    },
+  },
+  {
+    slug: 'energy-storage-topological-spin-textures',
+    date: '2018-08-06',
+    tag: 'magnonics',
+    title: {
+      en: 'Energy storage via topological spin textures',
+      zh: '利用拓扑自旋结构储能',
+    },
+    summary: {
+      en: 'A “spin battery” based on topological spin textures could store energy without the degradation of chemical batteries—and integrate with spintronic circuits.',
+      zh: '一种基于拓扑自旋结构的“自旋电池”可以像化学电池一样储能，却不会随充放电循环退化，并可与自旋电子电路集成。',
+    },
+    original: 'en',
+    body: {
+      en: `Magnetic structures are usually studied for information storage and processing. In collaboration with Prof. Yaroslav Tserkovnyak, we proposed using the topological nature of spin textures for energy storage—a “spin battery.”
+
+The idea is analogous to a twisted rod: energy is loaded by applying opposite torques at the ends, stored as twisting, and locked in by fusing the ends. A magnetic rod works similarly, with the winding taking place in spin space rather than mechanical space. Applying opposite spin torques creates a spin spiral; pinning or fusing the ends prevents it from unwinding. Opening the ends releases the energy as magnetization dynamics, which can be harvested electrically through a spin-motive force. Unlike chemical batteries, such a topological spin battery does not degrade with repeated charge–discharge cycles.
+
+The work was published in *Physical Review Letters* as an Editors’ Suggestion and was done with Prof. Yaroslav Tserkovnyak at UCLA. The idea began during his visit to Fudan in the summer of 2017.
+
+**Publication:** Tserkovnyak, Y. & Xiao, J. Energy storage via topological spin textures. *Phys. Rev. Lett.* **121**, 127701 (2018). [DOI](https://doi.org/10.1103/PhysRevLett.121.127701)`,
+      zh: `磁结构通常被用于信息存储与处理。我们与 Yaroslav Tserkovnyak 教授合作，提出利用自旋结构的拓扑性质来储存能量，即一种“自旋电池”。
+
+这一想法可以类比于一根被扭转的杆：在两端施加相反的力矩，能量以扭曲的形式储存在杆中，再将两端固定以防解扭。磁性杆也可以以类似方式储能，只不过扭转发生在自旋空间而非机械空间。通过施加相反的自旋力矩，可以在磁性杆中形成自旋螺旋；将两端钉扎或融合可以防止其解开。打开两端后，储存的能量会以磁化动力学的形式释放，并可通过自旋电动势进行电学收集。与化学电池不同，这种拓扑自旋电池不会随反复充放电而退化。
+
+该工作发表于 *Physical Review Letters*，并被选为编辑推荐，与 UCLA 的 Yaroslav Tserkovnyak 教授合作完成；想法始于 2017 年夏天他访问复旦期间。
+
+**参考文献：** Tserkovnyak, Y. & Xiao, J. Energy storage via topological spin textures. *Phys. Rev. Lett.* **121**, 127701 (2018). [DOI](https://doi.org/10.1103/PhysRevLett.121.127701)`,
+    },
+  },
+  {
+    slug: 'sailing-magnetic-domain-wall',
+    date: '2018-10-18',
+    tag: 'magnonics',
+    title: {
+      en: 'Sailing a magnetic domain wall with polarized spin waves',
+      zh: '用偏振自旋波驱动磁畴壁',
+    },
+    summary: {
+      en: 'An antiferromagnetic domain wall moves only when driven by spin waves with one linear polarization, and stays still under the orthogonal one.',
+      zh: '反铁磁畴壁只在某一特定线偏振自旋波驱动下运动，而对正交偏振的自旋波没有响应。',
+    },
+    original: 'en',
+    body: {
+      en: `Weichao Yu and Jin Lan’s fourth joint paper on controlling antiferromagnetic domain walls with polarized spin waves has been published in *Physical Review B*.
+
+We find that an antiferromagnetic domain wall is pushed forward when the injected spin waves are polarized along one specific linear direction, while the orthogonal polarization leaves it unaffected—much like sailing a ship by harnessing a polarized wind. Whereas a domain wall can act as a spin-wave polarizer, here we demonstrate the inverse effect: polarization-selective domain-wall motion driven by spin waves. The wall velocity can reach the order of km/s, enabling fast memory or computing operations.
+
+Using an analytical model based on the Landau–Lifshitz–Gilbert equation, including relativistic effects, the Doppler effect, and wave-amplitude decay, we obtain results in good agreement with micromagnetic simulations. Together with the polarizing effect, this gives a complete scheme for exchanging information between dynamical spin waves and static magnetic textures, pointing toward logic-in-memory architectures based purely on magnetic systems.
+
+**Publication:** Yu, W., Lan, J. & Xiao, J. Polarization-selective spin wave driven domain-wall motion in antiferromagnets. *Phys. Rev. B* **98**, 144422 (2018). [DOI](https://doi.org/10.1103/PhysRevB.98.144422)`,
+      zh: `余伟超与兰金关于用偏振自旋波操控反铁磁畴壁的第四篇合作论文发表于 *Physical Review B*。
+
+我们发现，当注入的自旋波沿某一特定线偏振方向偏振时，反铁磁畴壁会被推着向前运动；而正交偏振的自旋波则不会影响它。这就像利用风帆航行，只不过这里的“风”可以是偏振的。畴壁可以作为自旋波偏振器，而这里我们展示了其逆效应：由自旋波驱动的偏振选择性畴壁运动。畴壁速度可达千米每秒量级，有望用于快速存储或计算。
+
+我们基于 Landau–Lifshitz–Gilbert 方程建立了包含相对论效应、多普勒效应和波振幅衰减的解析模型，结果与微磁学模拟吻合。结合畴壁的起偏作用，这一工作给出了动态自旋波与静态磁结构之间交换信息的完整方案，为纯磁性逻辑存内计算架构提供了可能。
+
+**参考文献：** Yu, W., Lan, J. & Xiao, J. Polarization-selective spin wave driven domain-wall motion in antiferromagnets. *Phys. Rev. B* **98**, 144422 (2018). [DOI](https://doi.org/10.1103/PhysRevB.98.144422)`,
     },
   },
 ];

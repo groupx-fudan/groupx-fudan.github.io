@@ -31,5 +31,25 @@ const htmlLang = lang === 'zh' ? 'zh-CN' : 'en';
       <slot />
     </main>
     <Footer lang={lang} />
+
+    <!-- Default Statcounter code for Group X
+    http://www.physics.fudan.edu.cn/tps/people/jxiao/ -->
+    <script is:inline type="text/javascript">
+      var sc_project=11434547;
+      var sc_invisible=0;
+      var sc_security="e5268968";
+      var sc_text=2;
+      var scJsHost = "https://";
+      document.write("<sc"+"ript type='text/javascript' src='" +
+        scJsHost+
+        "statcounter.com/counter/counter.js'></"+"script>");
+    </script>
+    <noscript><div class="statcounter"><a title="Web Analytics"
+      href="https://statcounter.com/" target="_blank"><img
+      class="statcounter"
+      src="https://c.statcounter.com/11434547/0/e5268968/0/"
+      alt="Web Analytics"
+      referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+    <!-- End of Statcounter Code -->
   </body>
 </html>

@@ -115,13 +115,13 @@ export const profile = {
     },
     travel: {
       en: [
-        { region: 'Asia (12)', countries: 'China, Thailand, Cambodia, Vietnam, Iran, Japan, Turkey, Israel, Singapore, South Korea, Pakistan, Kazakhstan' },
+        { region: 'Asia (14)', countries: 'China, Thailand, Cambodia, Vietnam, Iran, Japan, Turkey, Israel, Singapore, South Korea, Qatar, Uzbekistan, Pakistan, Kazakhstan' },
         { region: 'Europe (18)', countries: 'The Netherlands, Norway, Spain, Belgium, Greece, France, Monaco, Germany, United Kingdom, Austria, Denmark, Hungary, Slovakia, Poland, Czech Republic, Italy, Switzerland, Russia' },
         { region: 'North/South America (6)', countries: 'United States, Mexico, Argentina, Panama, Canada, Peru' },
         { region: 'Africa (1)', countries: 'Kenya' },
       ],
       zh: [
-        { region: '亚洲（12）', countries: '中国、泰国、柬埔寨、越南、伊朗、日本、土耳其、以色列、新加坡、韩国、巴基斯坦、哈萨克斯坦' },
+        { region: '亚洲（14）', countries: '中国、泰国、柬埔寨、越南、伊朗、日本、土耳其、以色列、新加坡、韩国、卡塔尔、乌兹别克斯坦、巴基斯坦、哈萨克斯坦' },
         { region: '欧洲（18）', countries: '荷兰、挪威、西班牙、比利时、希腊、法国、摩纳哥、德国、英国、奥地利、丹麦、匈牙利、斯洛伐克、波兰、捷克、意大利、瑞士、俄罗斯' },
         { region: '北美/南美（6）', countries: '美国、墨西哥、阿根廷、巴拿马、加拿大、秘鲁' },
         { region: '非洲（1）', countries: '肯尼亚' },

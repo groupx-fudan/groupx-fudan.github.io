@@ -95,6 +95,7 @@ const patentList: Patent[] = [
     application: 'CN202211003034.7',
     inventors: 'Xiao, J. & Chen, X.',
     filed: '2022-08-19',
+    granted: '2026-12-08',
   },
 ];
 

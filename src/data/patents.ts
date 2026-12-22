@@ -15,10 +15,19 @@ const patentList: Patent[] = [
       zh: '一种计算器件及其计算方法',
     },
     number: 'ZL 2018 1 0913713.5',
-    note: { en: 'US application 16/420,067', zh: '美国申请 16/420,067' },
     inventors: 'Xiao, J., Yu, W. & Lan, J.',
     filed: '2018-08-10',
     granted: '2021-01-01',
+  },
+  {
+    title: {
+      en: 'Logic computing',
+      zh: '逻辑计算',
+    },
+    number: 'US 16/420,067',
+    note: { en: 'US Patent Application', zh: '美国专利申请' },
+    inventors: 'Xiao, J., Yu, W. & Lan, J.',
+    filed: '2019-05-22',
   },
   {
     title: {

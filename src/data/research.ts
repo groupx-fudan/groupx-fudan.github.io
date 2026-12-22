@@ -58,21 +58,23 @@ export const researchAreas: ResearchArea[] = [
     index: '03',
     title: { en: 'Magnonics & spin waves', zh: '磁振子学与自旋波' },
     short: {
-      en: 'Spin waves carry information without moving charge. We study their polarization, scattering, and control by magnetic textures.',
-      zh: '自旋波不输运电荷却能携带信息。我们研究其偏振、散射以及磁结构对它的控制。',
+      en: 'Spin waves carry information without moving charge. We study their polarization, scattering, and control by magnetic textures, together with the LLG spin dynamics and micromagnetic spectra that govern them.',
+      zh: '自旋波不输运电荷却能携带信息。我们研究其偏振、散射以及磁结构对它的控制，也研究支配它们的 LLG 自旋动力学与微磁学谱。',
     },
     long: {
-      en: 'A spin wave is a collective excitation of magnetic moments—a ripple in the spin order that can carry energy and information with very little dissipation. We work on the ingredients of a magnonic technology: waveguides, diodes, polarizers, retarders, lenses, and logic gates. Magnetic textures such as domain walls and skyrmions act on spin waves much as optical elements act on light, and we use this analogy to design reconfigurable magnonic devices.',
-      zh: '自旋波是磁矩的集体激发——自旋序中的涟漪，能以极低耗散携带能量与信息。我们研究磁振子技术的各个构件：波导、二极管、偏振器、延迟器、透镜与逻辑门。畴壁、斯格明子等磁结构对自旋波的作用，很像光学元件对光的作用；我们借助这一类比设计可重构的磁振子器件。',
+      en: 'A spin wave is a collective excitation of magnetic moments—a ripple in the spin order that can carry energy and information with very little dissipation. We work on the ingredients of a magnonic technology: waveguides, diodes, polarizers, retarders, lenses, and logic gates. Magnetic textures such as domain walls and skyrmions act on spin waves much as optical elements act on light, and we use this analogy to design reconfigurable magnonic devices. Spin dynamics is the grammar of everything else we do: we study the Landau-Lifshitz-Gilbert equation and its limits, current-induced switching and precession, spin-wave eigenmodes, and the response of magnetic textures to external drives. We also build simulation tools—including a frequency-domain micromagnetic module on COMSOL—so that the group and its collaborators can compute spectra and dispersions efficiently.',
+      zh: '自旋波是磁矩的集体激发——自旋序中的涟漪，能以极低耗散携带能量与信息。我们研究磁振子技术的各个构件：波导、二极管、偏振器、延迟器、透镜与逻辑门。畴壁、斯格明子等磁结构对自旋波的作用，很像光学元件对光的作用；我们借助这一类比设计可重构的磁振子器件。自旋动力学是我们所有工作的语法：我们研究 Landau-Lifshitz-Gilbert 方程及其极限、电流诱导的翻转与进动、自旋波本征模，以及磁结构对外部驱动的响应。我们也构建模拟工具——包括基于 COMSOL 的频域微磁学模块——让课题组与合作者能够高效计算谱与色散。',
     },
     keywords: {
-      en: ['Spin-wave polarization', 'Magnonic devices', 'Skyrmions', 'Magnetic textures'],
-      zh: ['自旋波偏振', '磁振子器件', '斯格明子', '磁结构'],
+      en: ['Spin-wave polarization', 'Magnonic devices', 'LLG dynamics', 'Micromagnetics'],
+      zh: ['自旋波偏振', '磁振子器件', 'LLG 动力学', '微磁学'],
     },
     papers: [
       'Magnetic texture based magnonics',
       'Spin-Wave Diode',
-      'Skew scattering and side jump of spin wave across magnetic texture',
+      'Macrospin models of spin transfer dynamics',
+      'A frequency-domain micromagnetic simulation module based on COMSOL Multiphysics',
+      'Dynamic control of coupling regimes in oscillator systems via tunable open channels',
     ],
   },
   {
@@ -98,30 +100,8 @@ export const researchAreas: ResearchArea[] = [
     ],
   },
   {
-    id: 'spin-dynamics',
-    index: '05',
-    title: { en: 'Spin dynamics', zh: '自旋动力学' },
-    short: {
-      en: 'From macrospin models to micromagnetic spectra, we describe how magnetization moves, relaxes, and responds.',
-      zh: '从宏自旋模型到微磁学谱，我们描述磁化如何运动、弛豫与响应。',
-    },
-    long: {
-      en: 'Spin dynamics is the grammar of everything else we do. We study the Landau-Lifshitz-Gilbert equation and its limits, current-induced switching and precession, spin-wave eigenmodes, and the response of magnetic textures to external drives. We also build simulation tools—including a frequency-domain micromagnetic module on COMSOL—so that the group and its collaborators can compute spectra and dispersions efficiently.',
-      zh: '自旋动力学是我们所有工作的语法。我们研究 Landau-Lifshitz-Gilbert 方程及其极限、电流诱导的翻转与进动、自旋波本征模，以及磁结构对外部驱动的响应。我们也构建模拟工具——包括基于 COMSOL 的频域微磁学模块——让课题组与合作者能够高效计算谱与色散。',
-    },
-    keywords: {
-      en: ['LLG dynamics', 'Micromagnetics', 'Spin-transfer torque', 'Eigenmode spectra'],
-      zh: ['LLG 动力学', '微磁学', '自旋转移力矩', '本征模谱'],
-    },
-    papers: [
-      'Macrospin models of spin transfer dynamics',
-      'A frequency-domain micromagnetic simulation module based on COMSOL Multiphysics',
-      'Dynamic control of coupling regimes in oscillator systems via tunable open channels',
-    ],
-  },
-  {
     id: 'spin-transport',
-    index: '06',
+    index: '05',
     title: { en: 'Spin transport', zh: '自旋输运' },
     short: {
       en: 'How does spin flow through metals, insulators, and interfaces? We study spin Hall effects, spin pumping, and magnetoresistance.',

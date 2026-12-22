@@ -1,7 +1,7 @@
 [
   {
     "type": "article",
-    "field": "spin-dynamics",
+    "field": "magnonics",
     "year": 2026,
     "authors": "Zeng, X., Wang, J. & Xiao, J.",
     "title": "Synchronization enhancement by dissipative coupling",
@@ -216,7 +216,7 @@
     "details": "13, 055108 (2023)",
     "url": "https://doi.org/10.1063/5.0143262",
     "raw": "Zhang, J., Yu, W., Chen, X. & __Xiao, J.__ A frequency-domain micromagnetic simulation module based on COMSOL Multiphysics. [_AIP Advances_ 13, 055108 (2023)](https://doi.org/10.1063/5.0143262).",
-    "field": "spin-dynamics"
+    "field": "magnonics"
   },
   {
     "type": "article",
@@ -721,7 +721,7 @@
     "details": "87, 020409 (2013)",
     "url": "http://link.aps.org/doi/10.1103/PhysRevB.87.020409",
     "raw": "Zhou, Y., __Xiao, J.__, Bauer, G. E. W. & Zhang, F. C. Field-free synthetic-ferromagnet spin torque oscillator. [_Phys. Rev. B_ 87, 020409 (2013)](http://link.aps.org/doi/10.1103/PhysRevB.87.020409).",
-    "field": "spin-dynamics"
+    "field": "magnonics"
   },
   {
     "type": "article",
@@ -776,7 +776,7 @@
     "details": "104, 17008 (2013)",
     "url": "http://iopscience.iop.org/0295-5075/104/1/17008",
     "raw": "Grigoryan, V. & __Xiao, J.__ Dynamical spin-spin coupling of quantum dots. [_EPL_ 104, 17008 (2013)](http://iopscience.iop.org/0295-5075/104/1/17008).",
-    "field": "spin-dynamics"
+    "field": "magnonics"
   },
   {
     "type": "chapter",
@@ -896,7 +896,7 @@
     "details": "73, 054428–10 (2006)",
     "url": "http://link.aps.org/abstract/PRB/v73/e054428",
     "raw": "__Xiao, J.__, Zangwill, A. & Stiles, M. D. Spin-transfer torque for continuously variable magnetization. [_Phys. Rev. B_ 73, 054428–10 (2006)](http://link.aps.org/abstract/PRB/v73/e054428).",
-    "field": "spin-dynamics"
+    "field": "magnonics"
   },
   {
     "type": "article",
@@ -907,7 +907,7 @@
     "details": "72, 014446–13 (2005)",
     "url": "http://link.aps.org/abstract/PRB/v72/e014446",
     "raw": "__Xiao, J.__, Zangwill, A. & Stiles, M. D. Macrospin models of spin transfer dynamics. [_Phys. Rev. B_ 72, 014446–13 (2005)](http://link.aps.org/abstract/PRB/v72/e014446).",
-    "field": "spin-dynamics"
+    "field": "magnonics"
   },
   {
     "type": "article",
@@ -929,6 +929,6 @@
     "details": "69, 054408 (2004)",
     "url": "http://link.aps.org/abstract/PRB/v69/e054408",
     "raw": "Stiles, M. D., __Xiao, J.__ & Zangwill, A. Phenomenological theory of current-induced magnetization precession. [_Phys. Rev. B_ 69, 054408 (2004)](http://link.aps.org/abstract/PRB/v69/e054408).",
-    "field": "spin-dynamics"
+    "field": "magnonics"
   }
 ]

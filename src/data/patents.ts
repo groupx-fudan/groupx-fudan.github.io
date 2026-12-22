@@ -21,13 +21,13 @@ const patentList: Patent[] = [
   },
   {
     title: {
-      en: 'Logic computing',
+      en: 'LOGIC COMPUTING',
       zh: '逻辑计算',
     },
-    number: 'US 16/420,067',
-    note: { en: 'US Patent Application', zh: '美国专利申请' },
+    number: 'US 11,647,679',
     inventors: 'Xiao, J., Yu, W. & Lan, J.',
-    filed: '2019-05-22',
+    filed: '2021-11-25',
+    granted: '2023-05-09',
   },
   {
     title: {

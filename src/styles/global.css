@@ -1090,6 +1090,7 @@ strong {
 }
 
 .pub-item {
+  min-width: 0;
   padding: 0.7rem 0;
   border-bottom: 1px solid var(--line);
 }
@@ -1106,10 +1107,13 @@ strong {
 }
 
 .pub-title {
+  overflow: hidden;
   font-family: var(--font-body);
   font-size: 0.98rem;
   font-weight: 600;
   line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .pub-title a {

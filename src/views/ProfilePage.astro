@@ -1,0 +1,128 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ui, type Lang } from '../i18n/ui';
+import { localizePath, asset } from '../i18n/utils';
+import { pi } from '../data/members';
+import { profile } from '../data/profile';
+import { SITE } from '../consts';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${t.people.piName} — ${lang === 'zh' ? 'Group X · 复旦大学' : 'Group X · Fudan University'}`}
+  description={t.people.piBio[0]}
+>
+  <header class="page-header">
+    <div class="container">
+      <p class="eyebrow">{t.profile.kicker}</p>
+      <h1>{t.people.piName} <span class="profile-name-zh">{t.people.piChinese}</span></h1>
+      <p class="lede">{t.people.piTitle}</p>
+      <p class="page-meta"><a href={localizePath('/people/', lang)}>← {t.profile.backToPeople}</a></p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="pi-block">
+        <img class="pi-photo" src={asset(pi.photo ?? '/images/logo-x.png')} alt={t.people.piName} loading="eager" decoding="async" />
+        <div>
+          <h2 class="pi-name">{t.people.piName} <span>{t.people.piChinese}</span></h2>
+          <p class="pi-role">{t.people.piTitle}</p>
+          {t.people.piBio.map((paragraph) => <p>{paragraph}</p>)}
+          <p class="pi-links">
+            <a href={SITE.links.scholar} target="_blank" rel="noopener">Google Scholar</a>
+            <a href={SITE.links.webofscience} target="_blank" rel="noopener">Web of Science</a>
+            <a href={SITE.links.researchgate} target="_blank" rel="noopener">ResearchGate</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="profile-grid">
+        <aside class="profile-sidebar">
+          <section class="profile-side-block">
+            <h2>{t.profile.contactHeading}</h2>
+            <p>{SITE.email}<br />{SITE.phone}</p>
+            <p>{lang === 'zh'
+              ? '复旦大学江湾校区物理楼 S528，上海市淞沪路 2005 号，200438'
+              : 'Physics Building S528, Jiangwan Campus, Fudan University, 2005 Songhu Road, Shanghai 200438, China'}</p>
+          </section>
+
+          <section class="profile-side-block">
+            <h2>{t.profile.interestsHeading}</h2>
+            <ul class="profile-interests">
+              {t.people.interestsList.map((interest) => <li>{interest}</li>)}
+            </ul>
+          </section>
+        </aside>
+
+        <div class="profile-main">
+          <section class="subsection">
+            <h2>{t.profile.basicsHeading}</h2>
+            <dl class="profile-facts">
+              {profile.basics.map((item) => (
+                <div class="profile-fact">
+                  <dt>{item.label[lang]}</dt>
+                  <dd>{item.value[lang]}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+
+          <section class="subsection">
+            <h2>{t.profile.employmentHeading}</h2>
+            <div class="timeline">
+              {profile.employment.map((item) => (
+                <article class="timeline-item">
+                  <p class="timeline-period">{item.period[lang]}</p>
+                  <div>
+                    <p class="timeline-role">{item.role[lang]}</p>
+                    <p class="timeline-detail">{item.org[lang]}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+
+          <section class="subsection">
+            <h2>{t.profile.educationHeading}</h2>
+            <div class="timeline">
+              {profile.education.map((item) => (
+                <article class="timeline-item">
+                  <p class="timeline-period">{item.period[lang]}</p>
+                  <div>
+                    <p class="timeline-role">{item.degree[lang]}</p>
+                    <p class="timeline-detail">{item.org[lang]}</p>
+                    {item.advisor && <p class="timeline-detail">{t.profile.advisor}: {item.advisor[lang]}</p>}
+                    {item.thesis && (
+                      <p class="timeline-detail">
+                        {t.profile.thesis}: {item.thesis[lang]}
+                        {item.thesisUrl && <> · <a href={item.thesisUrl} target="_blank" rel="noopener">PDF ↗</a></>}
+                      </p>
+                    )}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+
+          <section class="subsection">
+            <h2>{t.profile.beyondHeading}</h2>
+            {profile.beyond.paragraphs[lang].map((paragraph) => <p class="profile-paragraph">{paragraph}</p>)}
+            <ul class="profile-travel">
+              {profile.beyond.travel[lang].map((region) => (
+                <li><strong>{region.region}:</strong> {region.countries}</li>
+              ))}
+            </ul>
+          </section>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

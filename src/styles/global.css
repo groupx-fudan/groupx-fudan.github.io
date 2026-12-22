@@ -657,6 +657,139 @@ strong {
   color: var(--muted);
 }
 
+.pi-name a {
+  text-decoration: none;
+}
+
+.pi-name a:hover {
+  color: var(--accent);
+}
+
+.profile-name-zh {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  gap: 3rem;
+  margin-top: 2.5rem;
+  align-items: start;
+}
+
+.profile-sidebar {
+  display: grid;
+  gap: 1.8rem;
+}
+
+.profile-side-block h2 {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--ink);
+  margin-bottom: 0.75rem;
+}
+
+.profile-side-block p {
+  margin-top: 0.45rem;
+  color: var(--ink-2);
+  font-size: 0.84rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.profile-interests {
+  display: grid;
+  gap: 0.35rem;
+  color: var(--ink-2);
+  font-size: 0.85rem;
+  list-style: none;
+}
+
+.profile-main .subsection:first-child {
+  margin-top: 0;
+}
+
+.profile-facts,
+.timeline {
+  border-top: 1px solid var(--line);
+}
+
+.profile-fact,
+.timeline-item {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.profile-fact dt {
+  color: var(--accent);
+  font-size: 0.76rem;
+}
+
+.profile-fact dd {
+  color: var(--ink-2);
+  font-size: 0.87rem;
+  line-height: 1.55;
+}
+
+.timeline-period {
+  color: var(--accent);
+  font-size: 0.76rem;
+  padding-top: 0.12rem;
+}
+
+.timeline-role {
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.timeline-detail {
+  margin-top: 0.2rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.profile-paragraph {
+  max-width: 70ch;
+  margin-top: 0.7rem;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.profile-travel {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 1rem;
+  padding-top: 0.2rem;
+  border-top: 1px solid var(--line);
+  color: var(--ink-2);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  list-style: none;
+}
+
+.profile-travel li {
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.profile-travel strong {
+  color: var(--ink);
+}
+
 .pi-role {
   color: var(--accent);
   font-size: 0.84rem;
@@ -1546,6 +1679,11 @@ html[lang='zh-CN'] .lede {
   .alumni-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .profile-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
 }
 
 @media (max-width: 720px) {
@@ -1571,6 +1709,12 @@ html[lang='zh-CN'] .lede {
 
   .pi-photo {
     width: 160px;
+  }
+
+  .profile-fact,
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
   }
 
   .pub-group,

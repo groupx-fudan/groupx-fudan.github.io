@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import MemberAvatar from '../components/MemberAvatar.astro';
 import { ui, type Lang } from '../i18n/ui';
-import { asset } from '../i18n/utils';
+import { asset, localizePath } from '../i18n/utils';
 import { currentMembers, alumni, pi, type Member } from '../data/members';
 import { groupPhotos } from '../data/groupPhotos';
 import { SITE } from '../consts';
@@ -36,9 +36,11 @@ const secondaryName = (member: Member) => (lang === 'zh' ? member.name.en : memb
   <section class="section">
     <div class="container">
       <div class="pi-block">
-        <img class="pi-photo" src={asset(pi.photo ?? '/images/logo-x.png')} alt={t.people.piName} loading="eager" decoding="async" />
+        <a href={localizePath('/people/jiang-xiao/', lang)}>
+          <img class="pi-photo" src={asset(pi.photo ?? '/images/logo-x.png')} alt={t.people.piName} loading="eager" decoding="async" />
+        </a>
         <div>
-          <h2 class="pi-name">{t.people.piName} <span>{t.people.piChinese}</span></h2>
+          <h2 class="pi-name"><a href={localizePath('/people/jiang-xiao/', lang)}>{t.people.piName}</a> <span>{t.people.piChinese}</span></h2>
           <p class="pi-role">{t.people.piTitle}</p>
           <p class="pi-education">{t.people.piEducation}</p>
           <p class="pi-contact">
@@ -48,6 +50,7 @@ const secondaryName = (member: Member) => (lang === 'zh' ? member.name.en : memb
               : 'Physics Building S528, Jiangwan Campus, 2005 Songhu Road, Shanghai 200438'}
           </p>
           <p class="pi-links">
+            <a href={localizePath('/people/jiang-xiao/', lang)}>{t.profile.viewProfile} →</a>
             <a href={SITE.links.scholar} target="_blank" rel="noopener">Google Scholar</a>
             <a href={SITE.links.webofscience} target="_blank" rel="noopener">Web of Science</a>
             <a href={SITE.links.researchgate} target="_blank" rel="noopener">ResearchGate</a>

@@ -6,10 +6,8 @@ export type PublicationField =
   | 'spin-computing'
   | 'antiferromagnetic-spintronics'
   | 'magnonics'
-  | 'spin-caloritronics'
-  | 'spin-cavitronics'
+  | 'spin-plus-x'
   | 'spin-dynamics'
-  | 'spin-mechanics'
   | 'spin-transport';
 
 export interface Publication {

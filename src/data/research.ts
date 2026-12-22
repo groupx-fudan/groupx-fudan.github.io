@@ -76,52 +76,30 @@ export const researchAreas: ResearchArea[] = [
     ],
   },
   {
-    id: 'spin-caloritronics',
+    id: 'spin-plus-x',
     index: '04',
-    title: { en: 'Spin caloritronics', zh: '自旋热电子学' },
+    title: { en: 'Spin + X', zh: '自旋 + X' },
     short: {
-      en: 'Heat and spin are deeply coupled. We study how temperature gradients generate, steer, and dissipate spin currents.',
-      zh: '热与自旋深度耦合。我们研究温度梯度如何产生、引导与耗散自旋流。',
+      en: 'When spins couple to other degrees of freedom—heat, photons, and mechanical motion—new hybrid phenomena appear. We study these cross-domain couplings.',
+      zh: '当自旋与热、光子、机械运动等其他自由度耦合时，会出现新的混合现象。我们研究这些跨领域耦合。',
     },
     long: {
-      en: 'The spin Seebeck effect showed that a temperature gradient across a magnetic insulator can drive a spin current into an adjacent metal—an idea that opened a new interface between magnetism and thermodynamics. We develop the theory of magnon-driven spin transport, magnon-phonon coupling, thermal spin pumping, and the noise that accompanies these processes. The goal is a consistent picture of how heat, spin, and charge exchange energy at interfaces.',
-      zh: '自旋塞贝克效应表明，磁性绝缘体中的温度梯度可以把自旋流驱动到相邻金属中——这一想法打开了磁学与热力学之间的新界面。我们发展磁振子驱动的自旋输运、磁振子-声子耦合、热自旋泵浦及其伴随噪声的理论，目标是在界面处建立热、自旋与电荷能量交换的自洽图像。',
+      en: 'Spin does not live alone. Coupled to heat, it produces the spin Seebeck effect and thermal spin pumping; coupled to photons in a microwave cavity, it hosts dissipative coupling, level attraction, exceptional points, and directional amplification; coupled to mechanical motion, it exchanges angular momentum through magnetostriction and hybrid resonators. We develop the theory of these Spin + X systems: magnon-driven transport, magnon-phonon coupling, non-Hermitian coupled-mode models, input-output physics, and the quantum limits of hybrid resonators. The common goal is a consistent picture of how spin exchanges energy and angular momentum with other degrees of freedom at interfaces and in hybrid structures.',
+      zh: '自旋并不孤立存在。与热耦合，它产生自旋塞贝克效应与热自旋泵浦；与微波腔中的光子耦合，它呈现出耗散耦合、能级吸引、奇异点与定向放大；与机械运动耦合，它通过磁致伸缩与混合振子交换角动量。我们发展这些“自旋 + X”系统的理论：磁振子驱动的输运、磁振子-声子耦合、非厄米耦合模式模型、输入-输出物理，以及混合振子的量子极限。共同目标是在界面与混合结构中，建立自旋如何与其他自由度交换能量与角动量的自洽图像。',
     },
     keywords: {
-      en: ['Spin Seebeck effect', 'Magnon-phonon coupling', 'Thermal spin pumping', 'Spin noise'],
-      zh: ['自旋塞贝克效应', '磁振子-声子耦合', '热自旋泵浦', '自旋噪声'],
-    },
-    papers: [
-      'Theory of magnon-driven spin Seebeck effect',
-      'Spin Seebeck insulator',
-      'Magnon, phonon, and electron temperature profiles and the spin Seebeck effect in magnetic insulator/normal metal hybrid structures',
-    ],
-  },
-  {
-    id: 'spin-cavitronics',
-    index: '05',
-    title: { en: 'Spin cavitronics', zh: '自旋腔电子学' },
-    short: {
-      en: 'When spins meet photons, hybrid states appear. We study dissipative coupling, level attraction, and the input-output physics of cavities.',
-      zh: '当自旋遇见光子，混合态便会出现。我们研究耗散耦合、能级吸引以及腔的输入-输出物理。',
-    },
-    long: {
-      en: 'A ferromagnetic insulator placed in a microwave cavity couples its collective spin mode to the cavity field. The resulting hybrid system is a laboratory for non-Hermitian physics: level repulsion and attraction, dissipative coupling, exceptional points, and directional amplification. We build minimal models and graphical input-output theories that make these effects transparent—and that can be compared directly with experiment.',
-      zh: '把铁磁绝缘体放入微波腔中，其集体自旋模式会与腔场耦合。这样的混合系统是非厄米物理的实验室：能级排斥与吸引、耗散耦合、奇异点以及定向放大。我们构建最小模型与图形化输入-输出理论，让这些效应变得透明，并能直接与实验比较。',
-    },
-    keywords: {
-      en: ['Cavity magnonics', 'Dissipative coupling', 'Level attraction', 'Non-Hermitian physics'],
-      zh: ['腔磁振子学', '耗散耦合', '能级吸引', '非厄米物理'],
+      en: ['Spin Seebeck effect', 'Cavity magnonics', 'Dissipative coupling', 'Magnetoelastic coupling'],
+      zh: ['自旋塞贝克效应', '腔磁振子学', '耗散耦合', '磁弹耦合'],
     },
     papers: [
       'Prediction of Attractive Level Crossing via a Dissipative Mode',
-      'Loop theory for input-output problems in cavities',
-      'Interpreting S-parameter spectra in coupled resonant systems: the role of probing configurations',
+      'Theory of magnon-driven spin Seebeck effect',
+      'Spin-Wave Excitation in Magnetic Insulators by Spin-Transfer Torque',
     ],
   },
   {
     id: 'spin-dynamics',
-    index: '06',
+    index: '05',
     title: { en: 'Spin dynamics', zh: '自旋动力学' },
     short: {
       en: 'From macrospin models to micromagnetic spectra, we describe how magnetization moves, relaxes, and responds.',
@@ -142,29 +120,8 @@ export const researchAreas: ResearchArea[] = [
     ],
   },
   {
-    id: 'spin-mechanics',
-    index: '07',
-    title: { en: 'Spin mechanics', zh: '自旋力学' },
-    short: {
-      en: 'Spin and mechanical motion exchange angular momentum. We explore the coupling between magnetization and mechanical resonators.',
-      zh: '自旋与机械运动交换角动量。我们探索磁化与机械振子之间的耦合。',
-    },
-    long: {
-      en: 'Magnetization carries angular momentum, and so does a mechanical oscillator. When the two are coupled, a drive on one can appear in the other. We are interested in the theory of spin-mechanical coupling: magnetostriction, torque-induced motion, hybrid resonators, and the quantum limits of transferring angular momentum between spin order and mechanical displacement.',
-      zh: '磁化携带角动量，机械振子也携带角动量。当二者耦合时，对其中一个的驱动可以出现在另一个上。我们关注自旋-机械耦合的理论：磁致伸缩、力矩诱导运动、混合振子，以及在自旋序与机械位移之间传递角动量的量子极限。',
-    },
-    keywords: {
-      en: ['Magnetostriction', 'Hybrid resonators', 'Angular momentum', 'Quantum limits'],
-      zh: ['磁致伸缩', '混合振子', '角动量', '量子极限'],
-    },
-    papers: [
-      'Spin-Wave Excitation in Magnetic Insulators by Spin-Transfer Torque',
-      'Bidirectional spin-wave-driven domain wall motion in ferrimagnets',
-    ],
-  },
-  {
     id: 'spin-transport',
-    index: '08',
+    index: '06',
     title: { en: 'Spin transport', zh: '自旋输运' },
     short: {
       en: 'How does spin flow through metals, insulators, and interfaces? We study spin Hall effects, spin pumping, and magnetoresistance.',

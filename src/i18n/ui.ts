@@ -83,13 +83,13 @@ export const ui = {
         ],
         stats: [
           { value: '80+', label: 'papers & preprints' },
-          { value: '8', label: 'research directions' },
+          { value: '6', label: 'research directions' },
           { value: '24', label: 'alumni & former members' },
         ],
       },
       research: {
         kicker: 'Research',
-        heading: 'Eight directions, one question: how do spins compute?',
+        heading: 'Six directions, one question: how do spins compute?',
         body: 'We move between fundamental spin dynamics and the design of devices that might one day think, remember, and sense with spins.',
         cta: 'See the full research programme',
       },
@@ -125,9 +125,9 @@ export const ui = {
       title: 'What we work on',
       lede: 'From the motion of a single spin to the architecture of a spin-based computer, our questions span scales, materials, and ways of thinking.',
       introKicker: 'The programme',
-      introHeading: 'One question, eight directions.',
+      introHeading: 'One question, six directions.',
       introBody:
-        'Spintronics asks how to control and manipulate the spin degree of freedom. Our group approaches that question theoretically: with equations, micromagnetic simulations, and close conversation with experiments. The eight areas below overlap constantly—a spin wave is also a transport problem, a cavity experiment is also a coupled-oscillator problem, and a computing architecture is also a statement about dynamics.',
+        'Spintronics asks how to control and manipulate the spin degree of freedom. Our group approaches that question theoretically: with equations, micromagnetic simulations, and close conversation with experiments. The six areas below overlap constantly—a spin wave is also a transport problem, a cavity experiment is also a coupled-oscillator problem, and a computing architecture is also a statement about dynamics.',
       methodsKicker: 'How we work',
       methodsHeading: 'Pencil, code, and conversation.',
       methodsBody:
@@ -157,7 +157,7 @@ export const ui = {
         'His research focuses on theoretical spintronics: spin transport, magnonics, antiferromagnetic dynamics, spin caloritronics, and unconventional computing. He enjoys simple models, careful simulations, and problems that connect theory to a possible device.',
       ],
       interests: 'Research interests',
-      interestsList: ['Spin transport', 'Magnonics', 'Antiferromagnetic spintronics', 'Spin caloritronics', 'Unconventional computing'],
+      interestsList: ['Spin transport', 'Magnonics', 'Antiferromagnetic spintronics', 'Spin + X', 'Unconventional computing'],
       links: 'Profiles',
       currentKicker: 'Current members',
       currentHeading: 'Who is here now',
@@ -378,13 +378,13 @@ export const ui = {
         ],
         stats: [
           { value: '80+', label: '篇论文与预印本' },
-          { value: '8', label: '个研究方向' },
+          { value: '6', label: '个研究方向' },
           { value: '24', label: '位校友与前成员' },
         ],
       },
       research: {
         kicker: '研究方向',
-        heading: '八个方向，同一个问题',
+        heading: '六个方向，同一个问题',
         body: '自旋如何计算？我们在基础自旋动力学与器件设计之间往返——那些器件也许终有一天会用自旋去思考、记忆与感知。',
         cta: '查看完整研究计划',
       },
@@ -420,9 +420,9 @@ export const ui = {
       title: '我们在做什么',
       lede: '从单个自旋的运动到自旋计算机的架构，我们的问题跨越尺度、材料与思维方式。',
       introKicker: '研究计划',
-      introHeading: '一个问题，八个方向。',
+      introHeading: '一个问题，六个方向。',
       introBody:
-        '自旋电子学追问如何控制与操纵自旋自由度。我们以理论的方式接近这个问题：用方程、微磁学模拟，以及与实验的密切对话。下面八个方向经常彼此重叠——自旋波同时也是一个输运问题，腔实验同时也是一个耦合振子问题，而一个计算架构同时也是一个关于动力学的命题。',
+        '自旋电子学追问如何控制与操纵自旋自由度。我们以理论的方式接近这个问题：用方程、微磁学模拟，以及与实验的密切对话。下面六个方向经常彼此重叠——自旋波同时也是一个输运问题，腔实验同时也是一个耦合振子问题，而一个计算架构同时也是一个关于动力学的命题。',
       methodsKicker: '工作方式',
       methodsHeading: '纸笔、代码与对话。',
       methodsBody:
@@ -452,7 +452,7 @@ export const ui = {
         '他的研究聚焦理论自旋电子学：自旋输运、磁振子学、反铁磁动力学、自旋热电子学以及非常规计算。他喜欢简单的模型、细致的模拟，以及那些能把理论与可能器件联系起来的问题。',
       ],
       interests: '研究兴趣',
-      interestsList: ['自旋输运', '磁振子学', '反铁磁自旋电子学', '自旋热电子学', '非常规计算'],
+      interestsList: ['自旋输运', '磁振子学', '反铁磁自旋电子学', '自旋 + X', '非常规计算'],
       links: '学术档案',
       currentKicker: '在读成员',
       currentHeading: '现在在这里的人',

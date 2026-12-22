@@ -51,7 +51,7 @@
     "details": "113, L020403 (2026)",
     "url": "https://doi.org/10.1103/c6b8-mrds",
     "raw": "Liu, Y. & __Xiao, J.__ Alternating spintronics: Capacitive behavior of spin valves and resonator applications. [_Phys. Rev. B_ 113, L020403 (2026)](https://doi.org/10.1103/c6b8-mrds).",
-    "field": "spin-cavitronics"
+    "field": "spin-plus-x"
   },
   {
     "type": "article",
@@ -128,7 +128,7 @@
     "details": "111, 115425 (2025)",
     "url": "https://doi.org/10.1103/PhysRevB.111.115425",
     "raw": "Wang, J. & __Xiao, J.__ Dynamic control of coupling regimes in oscillator systems via tunable open channels. [_Phys. Rev. B_ 111, 115425 (2025)](https://doi.org/10.1103/PhysRevB.111.115425).",
-    "field": "spin-cavitronics"
+    "field": "spin-plus-x"
   },
   {
     "type": "article",
@@ -150,7 +150,7 @@
     "details": ", OE 33, 7146–7154 (2025)",
     "url": "https://doi.org/10.1364/OE.551120",
     "raw": "Wang, J. & __Xiao, J.__ Interpreting S-parameter spectra in coupled resonant systems: the role of probing configurations. [_Opt. Express_, OE 33, 7146–7154 (2025)](https://doi.org/10.1364/OE.551120).",
-    "field": "spin-cavitronics"
+    "field": "spin-plus-x"
   },
   {
     "type": "article",
@@ -227,7 +227,7 @@
     "details": "91, 585–594 (2023)",
     "url": "https://doi.org/10.1119/5.0081906",
     "raw": "Lu, C. et al. An experimental demonstration of level attraction with coupled pendulums. [_American Journal of Physics_ 91, 585–594 (2023)](https://doi.org/10.1119/5.0081906).",
-    "field": "spin-mechanics"
+    "field": "spin-plus-x"
   },
   {
     "type": "article",
@@ -381,7 +381,7 @@
     "details": "101, 043824 (2020)",
     "url": "https://link.aps.org/doi/10.1103/PhysRevA.101.043824",
     "raw": "Yuan, H. Y., Yu, W. & __Xiao, J.__ Loop theory for input-output problems in cavities. [_Phys. Rev. A_ 101, 043824 (2020)](https://link.aps.org/doi/10.1103/PhysRevA.101.043824).",
-    "field": "spin-cavitronics"
+    "field": "spin-plus-x"
   },
   {
     "type": "article",
@@ -414,7 +414,7 @@
     "details": "123, 227201 (2019)",
     "url": "https://link.aps.org/doi/10.1103/PhysRevLett.123.227201",
     "raw": "Yu, W., Wang, J., Yuan, H. Y. & __Xiao, J.__ Prediction of Attractive Level Crossing via a Dissipative Mode. [_Phys. Rev. Lett._ 123, 227201 (2019)](https://link.aps.org/doi/10.1103/PhysRevLett.123.227201).",
-    "field": "spin-cavitronics"
+    "field": "spin-plus-x"
   },
   {
     "type": "article",
@@ -677,7 +677,7 @@
     "venue": "Spintronics for Next Generation Innovative Devices",
     "details": "125–140 · John Wiley & Sons, Ltd",
     "url": "https://onlinelibrary.wiley.com/doi/10.1002/9781118751886.ch7",
-    "field": "spin-caloritronics"
+    "field": "spin-plus-x"
   },
   {
     "type": "preprint",
@@ -765,7 +765,7 @@
     "details": "88, 094410 (2013)",
     "url": "http://link.aps.org/doi/10.1103/PhysRevB.88.094410",
     "raw": "Schreier, M. et al. Magnon, phonon, and electron temperature profiles and the spin Seebeck effect in magnetic insulator/normal metal hybrid structures. [_Phys. Rev. B_ 88, 094410 (2013)](http://link.aps.org/doi/10.1103/PhysRevB.88.094410).",
-    "field": "spin-caloritronics"
+    "field": "spin-plus-x"
   },
   {
     "type": "article",
@@ -808,7 +808,7 @@
     "details": "111, 103903-103903–12 (2012)",
     "url": "http://jap.aip.org/resource/1/japiau/v111/i10/p103903_s1",
     "raw": "Uchida, K. et al. Thermal spin pumping and magnon-phonon-mediated spin-Seebeck effect. [_Journal of Applied Physics_ 111, 103903-103903–12 (2012)](http://jap.aip.org/resource/1/japiau/v111/i10/p103903_s1).",
-    "field": "spin-caloritronics"
+    "field": "spin-plus-x"
   },
   {
     "type": "article",
@@ -819,7 +819,7 @@
     "details": "81, 214418 (2010)",
     "url": "http://link.aps.org/doi/10.1103/PhysRevB.81.214418",
     "raw": "__Xiao, J.__, Bauer, G. E. W., Uchida, K., Saitoh, E. & Maekawa, S. Theory of magnon-driven spin Seebeck effect. [_Phys. Rev. B_ 81, 214418 (2010)](http://link.aps.org/doi/10.1103/PhysRevB.81.214418).",
-    "field": "spin-caloritronics"
+    "field": "spin-plus-x"
   },
   {
     "type": "article",
@@ -830,7 +830,7 @@
     "details": "9, 894–897 (2010)",
     "url": "http://dx.doi.org/10.1038/nmat2856",
     "raw": "Uchida, K. et al. Spin Seebeck insulator. [_Nat Mater_ 9, 894–897 (2010)](http://dx.doi.org/10.1038/nmat2856).",
-    "field": "spin-caloritronics"
+    "field": "spin-plus-x"
   },
   {
     "type": "article",

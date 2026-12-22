@@ -92,7 +92,6 @@ const patentList: Patent[] = [
       zh: '真随机数生成器',
     },
     number: 'ZL 2022 1 1003034.7',
-    application: 'CN202211003034.7',
     inventors: 'Xiao, J. & Chen, X.',
     filed: '2022-08-19',
     granted: '2026-12-08',

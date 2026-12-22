@@ -1107,13 +1107,11 @@ strong {
 }
 
 .pub-title {
-  overflow: hidden;
   font-family: var(--font-body);
   font-size: 0.98rem;
   font-weight: 600;
   line-height: 1.4;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 .pub-title a {

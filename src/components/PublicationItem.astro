@@ -25,7 +25,7 @@ const typeLabel =
   data-search={`${publication.title} ${publication.authors} ${publication.venue} ${publication.year}`.toLowerCase()}
 >
   {typeLabel && <p class="pub-kind">{typeLabel}</p>}
-  <h3 class="pub-title" title={publication.title}>
+  <h3 class="pub-title">
     {publication.url ? <a href={publication.url} target="_blank" rel="noopener">{publication.title}</a> : publication.title}
   </h3>
   <p class="pub-meta">

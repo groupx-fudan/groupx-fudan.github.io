@@ -182,7 +182,7 @@ export const ui = {
     pubs: {
       kicker: 'Publications',
       title: 'Publications',
-      lede: 'Eighty-five papers, preprints, and book chapters from the group. Prof. Xiao’s name is highlighted.',
+      lede: 'Eighty-five papers, preprints, and book chapters from the group.',
       searchPlaceholder: 'Search by title, author, journal, or year…',
       byYear: 'By year',
       byField: 'By field',
@@ -463,7 +463,7 @@ export const ui = {
     pubs: {
       kicker: '论文',
       title: '论文',
-      lede: '课题组发表的 85 篇论文、预印本与书籍章节。肖江教授的名字以粗体标出。',
+      lede: '课题组发表的 85 篇论文、预印本与书籍章节。',
       searchPlaceholder: '按标题、作者、期刊或年份搜索…',
       byYear: '按年份',
       byField: '按领域',

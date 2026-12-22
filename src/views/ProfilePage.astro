@@ -114,7 +114,16 @@ const t = ui[lang];
 
           <section class="subsection">
             <h2>{t.profile.beyondHeading}</h2>
-            {profile.beyond.paragraphs[lang].map((paragraph) => <p class="profile-paragraph">{paragraph}</p>)}
+            <p class="profile-paragraph">
+              {profile.beyond.quiz.before[lang]}<a href={profile.beyond.quiz.url} target="_blank" rel="noopener">{profile.beyond.quiz.link[lang]} ↗</a>{profile.beyond.quiz.after[lang]}
+            </p>
+            <p class="profile-paragraph">{profile.beyond.winsIntro[lang]}</p>
+            <ul class="profile-wins">
+              {profile.beyond.wins.map((win) => (
+                <li><a href={win.url} target="_blank" rel="noopener">{win.label[lang]} ↗</a></li>
+              ))}
+            </ul>
+            <p class="profile-paragraph">{profile.beyond.travelIntro[lang]}</p>
             <ul class="profile-travel">
               {profile.beyond.travel[lang].map((region) => (
                 <li><strong>{region.region}:</strong> {region.countries}</li>

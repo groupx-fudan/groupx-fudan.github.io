@@ -78,15 +78,40 @@ export const profile = {
     },
   ],
   beyond: {
-    paragraphs: {
-      en: [
-        'I am a geography fan. I have liked geography since a very young age, so I always have a huge world map in my room, and I used to take the Geography Quiz from time to time. I submitted correct answers a couple of times—four of them were the first correct answers submitted, winning a 100-dollar prize from the website each time.',
-        'Maybe for the same reason, I am also enthusiastic about traveling. So far, I have travelled to over 30 countries:',
-      ],
-      zh: [
-        '我从小就是个地理迷，房间里一直挂着一幅巨大的世界地图，也时不时参加网上的 Geography Quiz。有几次我提交的答案正确，其中四次是最先提交的正确答案，每次都赢得了该网站的 100 美元奖励。',
-        '也许也是因为这个原因，我也热衷于旅行。到目前为止，我已经去过 30 多个国家：',
-      ],
+    quiz: {
+      url: 'http://www.worldatlas.com/geoquiz/current.htm',
+      before: {
+        en: 'I am a geography fan. I have liked geography since a very young age, so I always have a huge world map in my room, and I used to take the ',
+        zh: '我从小就是个地理迷，房间里一直挂着一幅巨大的世界地图，也时不时参加网上的 ',
+      },
+      link: { en: 'Geography Quiz', zh: 'Geography Quiz' },
+      after: { en: ' from time to time.', zh: '。' },
+    },
+    winsIntro: {
+      en: 'I submitted correct answers a couple of times—four of them were the first correct answers submitted, winning a 100-dollar prize from the website each time. The pictures of the correct answers are linked below:',
+      zh: '有几次我提交的答案正确，其中四次是最先提交的正确答案，每次都赢得了该网站的 100 美元奖励。正确答案的截图见以下链接：',
+    },
+    wins: [
+      {
+        label: { en: 'Bergen, Norway', zh: '挪威卑尔根' },
+        url: 'http://www.physics.fudan.edu.cn/tps/people/jxiao/geoquiz/geoquiz_bergen.html',
+      },
+      {
+        label: { en: 'The Republic of Kiribati', zh: '基里巴斯共和国' },
+        url: 'http://www.physics.fudan.edu.cn/tps/people/jxiao/geoquiz/geoquiz_hania.html',
+      },
+      {
+        label: { en: 'Hania, Crete Island, Greece', zh: '希腊克里特岛哈尼亚' },
+        url: 'http://www.physics.fudan.edu.cn/tps/people/jxiao/geoquiz/geoquiz_kirabati.html',
+      },
+      {
+        label: { en: 'Pyongyang, North Korea', zh: '朝鲜平壤' },
+        url: 'http://www.physics.fudan.edu.cn/tps/people/jxiao/geoquiz/geoquiz_pyongyang.html',
+      },
+    ],
+    travelIntro: {
+      en: 'Maybe for the same reason, I am also enthusiastic about traveling. So far, I have travelled to over 30 countries:',
+      zh: '也许也是因为这个原因，我也热衷于旅行。到目前为止，我已经去过 30 多个国家：',
     },
     travel: {
       en: [
